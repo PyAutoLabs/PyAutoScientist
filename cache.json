@@ -225,10 +225,10 @@
           "revision": "2026-11-30T08:44:18Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoEars": {
       "events": {
@@ -380,10 +380,10 @@
           "revision": "2026-11-17T14:13:40Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoEyes": {
       "events": {
@@ -525,7 +525,7 @@
           "revision": "2026-11-25T13:06:25Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "partial",
       "reason": "repository allowance reached",
       "cursor": "2026-11-25T20:07:37Z"
@@ -2820,13 +2820,223 @@
           "revision": "2026-11-30T12:35:02Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoGalaxy": {
       "events": {
+        "PyAutoLabs/PyAutoGalaxy#804:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#804:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#804",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-12-01T08:32:41Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "refactor: parametrise mass/stellar profile tests (profile tests slice 3)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/804"
+        },
+        "PyAutoLabs/PyAutoGalaxy#802:comment-7292569886": {
+          "id": "PyAutoLabs/PyAutoGalaxy#802:comment-7292569886",
+          "task": "PyAutoLabs/PyAutoGalaxy#802",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T21:33:18Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "refactor: parametrise mass/total profile tests (profile tests slice 2)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/802#issuecomment-7292569886"
+        },
+        "PyAutoLabs/PyAutoGalaxy#802:closed": {
+          "id": "PyAutoLabs/PyAutoGalaxy#802:closed",
+          "task": "PyAutoLabs/PyAutoGalaxy#802",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T21:33:16Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "refactor: parametrise mass/total profile tests (profile tests slice 2)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/802"
+        },
+        "PyAutoLabs/PyAutoGalaxy#803:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#803:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#803",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T21:33:14Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "refactor: parametrise mass/total profile tests (profile tests slice 2)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/803"
+        },
+        "PyAutoLabs/PyAutoGalaxy#803:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#803:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#803",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T20:26:49Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "refactor: parametrise mass/total profile tests (profile tests slice 2)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/803"
+        },
+        "PyAutoLabs/PyAutoGalaxy#802:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#802:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#802",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T20:13:01Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "refactor: parametrise mass/total profile tests (profile tests slice 2)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/802"
+        },
+        "PyAutoLabs/PyAutoGalaxy#800:comment-7289981217": {
+          "id": "PyAutoLabs/PyAutoGalaxy#800:comment-7289981217",
+          "task": "PyAutoLabs/PyAutoGalaxy#800",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T19:49:04Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "refactor: parametrise light profile tests (profile tests slice 1)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/800#issuecomment-7289981217"
+        },
+        "PyAutoLabs/PyAutoGalaxy#800:closed": {
+          "id": "PyAutoLabs/PyAutoGalaxy#800:closed",
+          "task": "PyAutoLabs/PyAutoGalaxy#800",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T19:48:56Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "refactor: parametrise light profile tests (profile tests slice 1)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/800"
+        },
+        "PyAutoLabs/PyAutoGalaxy#801:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#801:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#801",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T19:48:54Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "refactor: parametrise light profile tests (profile tests slice 1)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/801"
+        },
+        "PyAutoLabs/PyAutoGalaxy#801:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#801:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#801",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T19:16:08Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "refactor: parametrise light profile tests (profile tests slice 1)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/801"
+        },
+        "PyAutoLabs/PyAutoGalaxy#800:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#800:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#800",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T18:13:59Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "refactor: parametrise light profile tests (profile tests slice 1)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/800"
+        },
+        "PyAutoLabs/PyAutoGalaxy#798:comment-7285262780": {
+          "id": "PyAutoLabs/PyAutoGalaxy#798:comment-7285262780",
+          "task": "PyAutoLabs/PyAutoGalaxy#798",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T16:48:37Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "refactor: one sum over mass-profile lists; de-duplicate variant prior configs (declare-once s7)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/798#issuecomment-7285262780"
+        },
+        "PyAutoLabs/PyAutoGalaxy#798:closed": {
+          "id": "PyAutoLabs/PyAutoGalaxy#798:closed",
+          "task": "PyAutoLabs/PyAutoGalaxy#798",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T16:48:35Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "refactor: one sum over mass-profile lists; de-duplicate variant prior configs (declare-once s7)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/798"
+        },
+        "PyAutoLabs/PyAutoGalaxy#799:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#799:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#799",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T16:48:33Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "refactor: one sum over mass-profile lists; de-duplicate variant prior configs (declare-once s7)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799"
+        },
+        "PyAutoLabs/PyAutoGalaxy#799:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#799:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#799",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T14:26:12Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "refactor: one sum over mass-profile lists; de-duplicate variant prior configs (declare-once s7)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/799"
+        },
+        "PyAutoLabs/PyAutoGalaxy#798:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#798:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#798",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T14:25:07Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "refactor: one sum over mass-profile lists; de-duplicate variant prior configs (declare-once s7)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/798"
+        },
+        "PyAutoLabs/PyAutoGalaxy#796:comment-7280826864": {
+          "id": "PyAutoLabs/PyAutoGalaxy#796:comment-7280826864",
+          "task": "PyAutoLabs/PyAutoGalaxy#796",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T14:05:47Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "refactor: declare dark-matter parameterisations and one lensing-units helper (declare-once s6)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/796#issuecomment-7280826864"
+        },
+        "PyAutoLabs/PyAutoGalaxy#796:closed": {
+          "id": "PyAutoLabs/PyAutoGalaxy#796:closed",
+          "task": "PyAutoLabs/PyAutoGalaxy#796",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T14:05:46Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "refactor: declare dark-matter parameterisations and one lensing-units helper (declare-once s6)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/796"
+        },
+        "PyAutoLabs/PyAutoGalaxy#797:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#797:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#797",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T14:05:44Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "refactor: declare dark-matter parameterisations; one lensing-units helper (declare-once s6)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797"
+        },
+        "PyAutoLabs/PyAutoGalaxy#797:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#797:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#797",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T12:53:43Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "refactor: declare dark-matter parameterisations; one lensing-units helper (declare-once s6)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/797"
+        },
+        "PyAutoLabs/PyAutoGalaxy#796:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#796:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#796",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T12:37:08Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "refactor: declare dark-matter parameterisations and one lensing-units helper (declare-once s6)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/796"
+        },
         "PyAutoLabs/PyAutoGalaxy#795:opened": {
           "id": "PyAutoLabs/PyAutoGalaxy#795:opened",
           "task": "PyAutoLabs/PyAutoGalaxy#795",
@@ -2907,6 +3117,26 @@
           "title": "refactor: write each radial profile function once (declare-once s4)",
           "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/791"
         },
+        "PyAutoLabs/PyAutoGalaxy#792:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#792:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#792",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T10:40:10Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "refactor: write each radial profile function once (declare-once s4)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792"
+        },
+        "PyAutoLabs/PyAutoGalaxy#792:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#792:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#792",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T10:34:22Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "refactor: write each radial profile function once (declare-once s4)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/792"
+        },
         "PyAutoLabs/PyAutoGalaxy#791:opened": {
           "id": "PyAutoLabs/PyAutoGalaxy#791:opened",
           "task": "PyAutoLabs/PyAutoGalaxy#791",
@@ -2936,6 +3166,16 @@
           "summary": "Task closed",
           "title": "refactor: derive Sph and fixed-parameter profile constructors (declare-once s3)",
           "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/789"
+        },
+        "PyAutoLabs/PyAutoGalaxy#790:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#790:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#790",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-11-30T08:43:58Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "refactor: derive Sph and fixed-parameter profile constructors (declare-once s3)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/790"
         },
         "PyAutoLabs/PyAutoGalaxy#790:opened": {
           "id": "PyAutoLabs/PyAutoGalaxy#790:opened",
@@ -6340,7 +6580,7 @@
           "is_pr": true,
           "issue": 776,
           "state": "closed",
-          "revision": "2026-11-29T16:12:05Z"
+          "revision": "2026-11-30T12:35:44Z"
         },
         "780": {
           "title": "fix: PIEMass/dPIEMassB0 exact through e = 0 — no 1e-5 ellipticity clip (#777)",
@@ -6424,7 +6664,7 @@
           "is_pr": true,
           "issue": 787,
           "state": "closed",
-          "revision": "2026-11-29T22:14:31Z"
+          "revision": "2026-11-30T12:35:41Z"
         },
         "789": {
           "title": "refactor: derive Sph and fixed-parameter profile constructors (declare-once s3)",
@@ -6437,8 +6677,8 @@
           "title": "refactor: derive Sph and fixed-parameter profile constructors (declare-once s3)",
           "is_pr": true,
           "issue": 789,
-          "state": "open",
-          "revision": "2026-11-29T22:30:05Z"
+          "state": "closed",
+          "revision": "2026-11-30T12:35:42Z"
         },
         "791": {
           "title": "refactor: write each radial profile function once (declare-once s4)",
@@ -6467,12 +6707,82 @@
           "issue": null,
           "state": "open",
           "revision": "2026-11-30T12:35:03Z"
+        },
+        "792": {
+          "title": "refactor: write each radial profile function once (declare-once s4)",
+          "is_pr": true,
+          "issue": 791,
+          "state": "closed",
+          "revision": "2026-11-30T12:35:43Z"
+        },
+        "797": {
+          "title": "refactor: declare dark-matter parameterisations; one lensing-units helper (declare-once s6)",
+          "is_pr": true,
+          "issue": 796,
+          "state": "closed",
+          "revision": "2026-11-30T14:05:46Z"
+        },
+        "796": {
+          "title": "refactor: declare dark-matter parameterisations and one lensing-units helper (declare-once s6)",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-11-30T14:05:47Z"
+        },
+        "799": {
+          "title": "refactor: one sum over mass-profile lists; de-duplicate variant prior configs (declare-once s7)",
+          "is_pr": true,
+          "issue": 798,
+          "state": "closed",
+          "revision": "2026-11-30T16:48:35Z"
+        },
+        "798": {
+          "title": "refactor: one sum over mass-profile lists; de-duplicate variant prior configs (declare-once s7)",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-11-30T16:48:37Z"
+        },
+        "801": {
+          "title": "refactor: parametrise light profile tests (profile tests slice 1)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-11-30T19:48:57Z"
+        },
+        "800": {
+          "title": "refactor: parametrise light profile tests (profile tests slice 1)",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-11-30T19:49:04Z"
+        },
+        "803": {
+          "title": "refactor: parametrise mass/total profile tests (profile tests slice 2)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-11-30T21:33:17Z"
+        },
+        "802": {
+          "title": "refactor: parametrise mass/total profile tests (profile tests slice 2)",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-11-30T21:33:18Z"
+        },
+        "804": {
+          "title": "refactor: parametrise mass/stellar profile tests (profile tests slice 3)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-01T08:32:41Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
-      "status": "partial",
-      "reason": "repository allowance reached; comment task metadata not yet collected",
-      "cursor": "2026-11-30T07:35:15Z"
+      "checked": "2026-12-01T09:33:14Z",
+      "status": "ok",
+      "reason": null,
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoGut": {
       "events": {
@@ -6533,10 +6843,10 @@
           "revision": "2026-11-12T21:09:24Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoHands": {
       "events": {
@@ -7052,10 +7362,10 @@
           "revision": "2026-11-30T11:56:18Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoHeart": {
       "events": {
@@ -9322,10 +9632,10 @@
           "revision": "2026-11-30T11:56:14Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoInsight": {
       "events": {
@@ -9396,10 +9706,10 @@
           "revision": "2026-11-12T21:09:40Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoLens": {
       "events": {
@@ -12484,10 +12794,10 @@
           "revision": "2026-11-30T12:35:04Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoMemory": {
       "events": {
@@ -12866,10 +13176,10 @@
           "revision": "2026-11-28T15:13:29Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoMind": {
       "events": {
@@ -15680,10 +15990,10 @@
           "revision": "2026-11-30T18:23:00Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoNerves": {
       "events": {
@@ -16205,10 +16515,10 @@
           "revision": "2026-11-25T19:18:49Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoPulse": {
       "events": {
@@ -16593,10 +16903,10 @@
           "revision": "2026-11-29T11:56:54Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoReduce": {
       "events": {
@@ -16657,10 +16967,10 @@
           "revision": "2026-11-12T21:08:58Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoScientist": {
       "events": {
@@ -16882,10 +17192,10 @@
           "revision": "2026-11-12T21:08:37Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autocti_assistant": {
       "events": {
@@ -17064,18 +17374,18 @@
           "revision": "2026-11-25T17:29:26Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autocti_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autocti_workspace": {
       "events": {
@@ -17446,10 +17756,10 @@
           "revision": "2026-11-22T18:14:38Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autocti_workspace_test": {
       "events": {
@@ -17611,10 +17921,10 @@
           "revision": "2026-11-26T13:13:59Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autofit_assistant": {
       "events": {
@@ -17793,10 +18103,10 @@
           "revision": "2026-11-25T17:29:23Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autofit_inference": {
       "events": {
@@ -17857,10 +18167,10 @@
           "revision": "2026-11-12T11:10:35Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autofit_profiling": {
       "events": {
@@ -19279,10 +19589,10 @@
           "revision": "2026-11-25T21:51:11Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autofit_visualization": {
       "events": {
@@ -19353,10 +19663,10 @@
           "revision": "2026-11-16T18:41:55Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autofit_workspace": {
       "events": {
@@ -19572,10 +19882,10 @@
           "revision": "2026-11-26T10:50:57Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autofit_workspace_developer": {
       "events": {
@@ -19636,10 +19946,10 @@
           "revision": "2026-11-18T08:54:03Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autofit_workspace_test": {
       "events": {
@@ -19764,10 +20074,10 @@
           "revision": "2026-11-22T18:09:35Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autogalaxy_assistant": {
       "events": {
@@ -20118,18 +20428,18 @@
           "revision": "2026-11-25T17:29:19Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autogalaxy_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autogalaxy_workspace": {
       "events": {
@@ -20813,10 +21123,10 @@
           "revision": "2026-11-28T15:20:10Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autogalaxy_workspace_test": {
       "events": {
@@ -21140,10 +21450,10 @@
           "revision": "2026-11-26T17:56:12Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autolens_assistant": {
       "events": {
@@ -22050,10 +22360,10 @@
           "revision": "2026-11-28T11:16:14Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autolens_inference": {
       "events": {
@@ -22899,10 +23209,10 @@
           "revision": "2026-11-26T11:34:42Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autolens_profiling": {
       "events": {
@@ -24249,7 +24559,7 @@
           "revision": "2026-11-25T16:25:06Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T10:29:36Z"
@@ -24367,10 +24677,10 @@
           "revision": "2026-11-25T13:04:05Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autolens_workspace": {
       "events": {
@@ -28836,10 +29146,10 @@
           "revision": "2026-11-29T12:03:58Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autolens_workspace_developer": {
       "events": {
@@ -28883,10 +29193,10 @@
           "revision": "2026-11-18T09:16:14Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autolens_workspace_test": {
       "events": {
@@ -29762,10 +30072,10 @@
           "revision": "2026-11-30T19:07:05Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/autoreduce_workspace": {
       "events": {
@@ -29880,10 +30190,10 @@
           "revision": "2026-11-12T17:53:17Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/euclid_strong_lens_modeling_pipeline": {
       "events": {
@@ -30846,10 +31156,10 @@
           "revision": "2026-11-26T20:25:55Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/pyautolabs.github.io": {
       "events": {
@@ -30910,10 +31220,10 @@
           "revision": "2026-11-18T08:53:58Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "Jammy2211/euclid_assistant": {
       "status": "unavailable",
@@ -30959,10 +31269,10 @@
           "revision": "2026-11-10T19:17:10Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/HowToGalaxy": {
       "events": {
@@ -31367,10 +31677,10 @@
           "revision": "2026-11-26T17:56:03Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/HowToLens": {
       "events": {
@@ -32367,10 +32677,10 @@
           "revision": "2026-11-26T18:38:47Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoArray": {
       "events": {
@@ -34506,13 +34816,83 @@
           "revision": "2026-11-29T11:13:25Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoBrain": {
       "events": {
+        "PyAutoLabs/PyAutoBrain#791:comment-7306288252": {
+          "id": "PyAutoLabs/PyAutoBrain#791:comment-7306288252",
+          "task": "PyAutoLabs/PyAutoBrain#791",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-01T09:09:07Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "feat: noise source drops expected log lines (TEST MODE, mp hint)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/791#issuecomment-7306288252"
+        },
+        "PyAutoLabs/PyAutoBrain#791:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#791:closed",
+          "task": "PyAutoLabs/PyAutoBrain#791",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-01T09:05:13Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: noise source drops expected log lines (TEST MODE, mp hint)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/791"
+        },
+        "PyAutoLabs/PyAutoBrain#792:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#792:merged",
+          "task": "PyAutoLabs/PyAutoBrain#792",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-01T09:05:12Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: noise source drops expected log lines (TEST MODE, mp hint)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/792"
+        },
+        "PyAutoLabs/PyAutoBrain#793:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#793:opened",
+          "task": "PyAutoLabs/PyAutoBrain#793",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-01T09:00:22Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: maintenance-shift rough edges (claimed repos, /prm wait, MERGED, heart-ack)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/793"
+        },
+        "PyAutoLabs/PyAutoBrain#792:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#792:opened",
+          "task": "PyAutoLabs/PyAutoBrain#792",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-01T08:50:31Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: noise source drops expected log lines (TEST MODE, mp hint)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/792"
+        },
+        "PyAutoLabs/PyAutoBrain#791:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#791:opened",
+          "task": "PyAutoLabs/PyAutoBrain#791",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-01T08:39:44Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: noise source drops expected log lines (TEST MODE, mp hint)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/791"
+        },
+        "PyAutoLabs/PyAutoBrain#790:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#790:opened",
+          "task": "PyAutoLabs/PyAutoBrain#790",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-01T08:39:42Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "fix: maintenance-shift rough edges (claimed repos, /prm wait, MERGED, heart-ack)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/790"
+        },
         "PyAutoLabs/PyAutoBrain#788:comment-7289197099": {
           "id": "PyAutoLabs/PyAutoBrain#788:comment-7289197099",
           "task": "PyAutoLabs/PyAutoBrain#788",
@@ -42421,12 +42801,40 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-11-30T19:19:11Z"
+        },
+        "790": {
+          "title": "fix: maintenance-shift rough edges (claimed repos, /prm wait, MERGED, heart-ack)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-01T09:00:24Z"
+        },
+        "793": {
+          "title": "fix: maintenance-shift rough edges (claimed repos, /prm wait, MERGED, heart-ack)",
+          "is_pr": true,
+          "issue": 790,
+          "state": "open",
+          "revision": "2026-12-01T09:04:33Z"
+        },
+        "792": {
+          "title": "feat: noise source drops expected log lines (TEST MODE, mp hint)",
+          "is_pr": true,
+          "issue": 791,
+          "state": "closed",
+          "revision": "2026-12-01T09:05:14Z"
+        },
+        "791": {
+          "title": "feat: noise source drops expected log lines (TEST MODE, mp hint)",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-01T09:09:07Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoBroca": {
       "events": {
@@ -42460,10 +42868,10 @@
           "revision": "2026-11-12T21:09:35Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoCTI": {
       "events": {
@@ -43026,10 +43434,10 @@
           "revision": "2026-11-26T20:32:16Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     },
     "PyAutoLabs/PyAutoCortex": {
       "events": {
@@ -43825,10 +44233,10 @@
           "revision": "2026-11-27T17:37:19Z"
         }
       },
-      "checked": "2026-11-30T20:30:09Z",
+      "checked": "2026-12-01T09:33:14Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-11-30T20:30:09Z"
+      "cursor": "2026-12-01T09:33:14Z"
     }
   },
   "next": 10,
