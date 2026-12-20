@@ -80,18 +80,18 @@
           "revision": "2026-11-30T08:44:18Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoEars": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoEyes": {
       "events": {
@@ -179,7 +179,7 @@
           "revision": "2026-11-25T13:06:25Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T20:07:37Z"
@@ -3599,7 +3599,7 @@
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-18T08:50:21Z"
+          "revision": "2026-12-20T03:44:34Z"
         },
         "1874": {
           "title": "fix: EP reports a log evidence when its searches estimate none",
@@ -3613,7 +3613,7 @@
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-18T09:06:49Z"
+          "revision": "2026-12-20T03:44:35Z"
         },
         "1876": {
           "title": "fix: EP moments projection mixes base and physical densities",
@@ -3648,21 +3648,21 @@
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-18T13:22:26Z"
+          "revision": "2026-12-20T03:44:33Z"
         },
         "1882": {
           "title": "fix: EP moments accepts a Uniform or LogUniform scale variable",
           "is_pr": true,
           "issue": 1878,
           "state": "closed",
-          "revision": "2026-12-19T10:11:54Z"
+          "revision": "2026-12-20T03:44:36Z"
         },
         "1883": {
           "title": "fix: call_wrap pads batched JAX calls to batch_size so every batch compiles once",
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-19T10:11:51Z"
+          "revision": "2026-12-20T03:44:49Z"
         },
         "1885": {
           "title": "refactor: split Fitness.batch_size into lh_batch_size and latent_batch_size",
@@ -3690,13 +3690,13 @@
           "is_pr": true,
           "issue": 1886,
           "state": "closed",
-          "revision": "2026-12-19T10:11:57Z"
+          "revision": "2026-12-20T03:44:42Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoGalaxy": {
       "events": {
@@ -9043,7 +9043,7 @@
           "is_pr": true,
           "issue": 886,
           "state": "closed",
-          "revision": "2026-12-18T08:42:24Z"
+          "revision": "2026-12-20T03:44:33Z"
         },
         "886": {
           "title": "fix: aggregator reload keeps an attached interferometer sparse operator",
@@ -9071,14 +9071,14 @@
           "is_pr": true,
           "issue": 888,
           "state": "closed",
-          "revision": "2026-12-18T13:22:08Z"
+          "revision": "2026-12-20T03:44:41Z"
         },
         "891": {
           "title": "fix: remove SersicGradient.decompose_convergence_via_mge (called a missing method)",
           "is_pr": true,
           "issue": 890,
           "state": "closed",
-          "revision": "2026-12-18T13:22:12Z"
+          "revision": "2026-12-20T03:44:48Z"
         },
         "892": {
           "title": "feat: joint inversion phase 2a — FitImagingJoint and AnalysisImagingJoint",
@@ -9092,20 +9092,20 @@
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-19T10:12:01Z"
+          "revision": "2026-12-20T03:44:40Z"
         },
         "894": {
           "title": "feat: north arrow on the data panel of fit subplots",
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-19T10:12:04Z"
+          "revision": "2026-12-20T03:44:45Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoGut": {
       "events": {
@@ -9139,10 +9139,10 @@
           "revision": "2026-12-10T21:05:04Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoHands": {
       "events": {
@@ -9600,10 +9600,10 @@
           "revision": "2026-12-18T09:02:31Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoHeart": {
       "events": {
@@ -11277,10 +11277,10 @@
           "revision": "2026-12-19T10:13:20Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoInsight": {
       "events": {
@@ -11459,10 +11459,10 @@
           "revision": "2026-12-10T21:04:43Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoLens": {
       "events": {
@@ -14168,27 +14168,27 @@
           "is_pr": true,
           "issue": 942,
           "state": "closed",
-          "revision": "2026-12-18T13:22:20Z"
+          "revision": "2026-12-20T03:44:47Z"
         },
         "945": {
           "title": "test: mirror interferometer primary-beam persistence in PyAutoLens",
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-18T13:22:23Z"
+          "revision": "2026-12-20T03:44:37Z"
         },
         "946": {
           "title": "feat: north arrow on the data panel of fit subplots",
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-19T10:12:07Z"
+          "revision": "2026-12-20T03:44:46Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoMemory": {
       "events": {
@@ -14313,10 +14313,10 @@
           "revision": "2026-12-10T21:13:53Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoMind": {
       "events": {
@@ -15623,10 +15623,10 @@
           "revision": "2026-12-18T15:45:09Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoNerves": {
       "events": {
@@ -15852,10 +15852,10 @@
           "revision": "2026-12-14T16:02:25Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoPulse": {
       "events": {
@@ -16145,10 +16145,10 @@
           "revision": "2026-12-11T16:00:18Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoReduce": {
       "events": {
@@ -18615,18 +18615,18 @@
           "revision": "2026-12-17T22:16:08Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoScientist": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autocti_assistant": {
       "events": {
@@ -18724,18 +18724,18 @@
           "revision": "2026-12-08T17:42:23Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autocti_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autocti_workspace": {
       "events": {
@@ -18907,10 +18907,10 @@
           "revision": "2026-12-03T12:14:18Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autocti_workspace_test": {
       "events": {
@@ -18971,10 +18971,10 @@
           "revision": "2026-12-02T09:39:36Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autofit_assistant": {
       "events": {
@@ -19035,18 +19035,18 @@
           "revision": "2026-11-25T17:29:23Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autofit_inference": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autofit_profiling": {
       "events": {
@@ -19785,18 +19785,18 @@
           "revision": "2026-11-25T21:51:11Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autofit_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autofit_workspace": {
       "events": {
@@ -19904,18 +19904,18 @@
           "revision": "2026-12-10T19:01:42Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autofit_workspace_developer": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autofit_workspace_test": {
       "events": {
@@ -20276,10 +20276,10 @@
           "revision": "2026-12-19T10:11:33Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autogalaxy_assistant": {
       "events": {
@@ -20367,10 +20367,10 @@
           "revision": "2026-12-08T17:42:19Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autogalaxy_visualization": {
       "events": {
@@ -20404,10 +20404,10 @@
           "revision": "2026-12-14T20:49:13Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autogalaxy_workspace": {
       "events": {
@@ -20741,10 +20741,10 @@
           "revision": "2026-12-17T20:44:24Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autogalaxy_workspace_test": {
       "events": {
@@ -20987,10 +20987,10 @@
           "revision": "2026-12-11T20:53:13Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autolens_assistant": {
       "events": {
@@ -21822,10 +21822,10 @@
           "revision": "2026-12-11T15:47:08Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autolens_inference": {
       "events": {
@@ -22287,10 +22287,10 @@
           "revision": "2026-12-17T20:07:29Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autolens_profiling": {
       "events": {
@@ -22496,7 +22496,7 @@
           "revision": "2026-11-25T16:25:06Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T10:29:36Z"
@@ -22651,10 +22651,10 @@
           "revision": "2026-12-14T20:50:36Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autolens_workspace": {
       "events": {
@@ -25199,10 +25199,10 @@
           "revision": "2026-12-17T22:16:00Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autolens_workspace_developer": {
       "events": {
@@ -25273,10 +25273,10 @@
           "revision": "2026-12-11T12:00:19Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autolens_workspace_test": {
       "events": {
@@ -26186,10 +26186,10 @@
           "revision": "2026-12-17T19:25:51Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/autoreduce_workspace": {
       "events": {
@@ -27022,10 +27022,10 @@
           "revision": "2026-12-17T22:16:04Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/euclid_strong_lens_modeling_pipeline": {
       "events": {
@@ -27762,10 +27762,10 @@
           "revision": "2026-12-19T10:11:40Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/pyauto_results_site": {
       "status": "unavailable",
@@ -27776,10 +27776,10 @@
     "PyAutoLabs/pyautolabs.github.io": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "Jammy2211/euclid_assistant": {
       "status": "unavailable",
@@ -27796,10 +27796,10 @@
     "PyAutoLabs/HowToFit": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/HowToGalaxy": {
       "events": {
@@ -27914,10 +27914,10 @@
           "revision": "2026-12-08T16:56:37Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/HowToLens": {
       "events": {
@@ -28113,10 +28113,10 @@
           "revision": "2026-12-14T16:45:42Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoArray": {
       "events": {
@@ -30151,7 +30151,7 @@
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-18T09:28:01Z"
+          "revision": "2026-12-20T03:44:38Z"
         },
         "747": {
           "title": "feat: aa.JointInversion with summed and independent routes (joint-inversion phase 1)",
@@ -30179,14 +30179,14 @@
           "is_pr": true,
           "issue": 749,
           "state": "closed",
-          "revision": "2026-12-18T13:22:15Z"
+          "revision": "2026-12-20T03:44:39Z"
         },
         "752": {
           "title": "feat: north arrow on north-up dataset plots",
           "is_pr": true,
           "issue": 751,
           "state": "closed",
-          "revision": "2026-12-18T13:22:17Z"
+          "revision": "2026-12-20T03:44:43Z"
         },
         "753": {
           "title": "feat: north arrow on the data panel of fit subplots",
@@ -30200,13 +30200,13 @@
           "is_pr": true,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-19T10:12:10Z"
+          "revision": "2026-12-20T03:44:44Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoBrain": {
       "events": {
@@ -36009,18 +36009,18 @@
           "revision": "2026-12-19T10:59:53Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoBroca": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoCTI": {
       "events": {
@@ -36145,10 +36145,10 @@
           "revision": "2026-12-14T09:07:17Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     },
     "PyAutoLabs/PyAutoCortex": {
       "events": {
@@ -36782,10 +36782,10 @@
           "revision": "2026-12-12T17:04:52Z"
         }
       },
-      "checked": "2026-12-20T02:11:01Z",
+      "checked": "2026-12-20T08:13:34Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T02:11:01Z"
+      "cursor": "2026-12-20T08:13:34Z"
     }
   },
   "next": 10,
