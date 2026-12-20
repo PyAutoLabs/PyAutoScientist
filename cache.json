@@ -80,18 +80,18 @@
           "revision": "2026-11-30T08:44:18Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoEars": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoEyes": {
       "events": {
@@ -179,7 +179,7 @@
           "revision": "2026-11-25T13:06:25Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T20:07:37Z"
@@ -3683,10 +3683,10 @@
           "revision": "2026-12-20T03:44:42Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoGalaxy": {
       "events": {
@@ -9021,10 +9021,10 @@
           "revision": "2026-12-20T03:44:45Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoGut": {
       "events": {
@@ -9058,10 +9058,10 @@
           "revision": "2026-12-10T21:05:04Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoHands": {
       "events": {
@@ -9546,10 +9546,10 @@
           "revision": "2026-12-20T11:44:17Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoHeart": {
       "events": {
@@ -11152,13 +11152,53 @@
           "revision": "2026-12-20T11:44:04Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoInsight": {
       "events": {
+        "PyAutoLabs/PyAutoInsight#52:merged": {
+          "id": "PyAutoLabs/PyAutoInsight#52:merged",
+          "task": "PyAutoLabs/PyAutoInsight#52",
+          "repo": "PyAutoLabs/PyAutoInsight",
+          "time": "2026-12-20T16:39:01Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: authoritative verdicts, typed card checks; NSS card split",
+          "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/52"
+        },
+        "PyAutoLabs/PyAutoInsight#52:opened": {
+          "id": "PyAutoLabs/PyAutoInsight#52:opened",
+          "task": "PyAutoLabs/PyAutoInsight#52",
+          "repo": "PyAutoLabs/PyAutoInsight",
+          "time": "2026-12-20T16:28:46Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: authoritative verdicts, typed card checks; NSS card split",
+          "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/52"
+        },
+        "PyAutoLabs/PyAutoInsight#51:merged": {
+          "id": "PyAutoLabs/PyAutoInsight#51:merged",
+          "task": "PyAutoLabs/PyAutoInsight#51",
+          "repo": "PyAutoLabs/PyAutoInsight",
+          "time": "2026-12-20T15:57:57Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: carded ready task under multi-galaxy-hard-samplers (phase 15c)",
+          "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/51"
+        },
+        "PyAutoLabs/PyAutoInsight#51:opened": {
+          "id": "PyAutoLabs/PyAutoInsight#51:opened",
+          "task": "PyAutoLabs/PyAutoInsight#51",
+          "repo": "PyAutoLabs/PyAutoInsight",
+          "time": "2026-12-20T15:54:29Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: carded ready task under multi-galaxy-hard-samplers (phase 15c)",
+          "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/51"
+        },
         "PyAutoLabs/PyAutoInsight#50:merged": {
           "id": "PyAutoLabs/PyAutoInsight#50:merged",
           "task": "PyAutoLabs/PyAutoInsight#50",
@@ -11359,12 +11399,26 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T14:23:02Z"
+        },
+        "51": {
+          "title": "feat: carded ready task under multi-galaxy-hard-samplers (phase 15c)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T15:57:59Z"
+        },
+        "52": {
+          "title": "fix: authoritative verdicts, typed card checks; NSS card split",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T16:39:03Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoLens": {
       "events": {
@@ -14050,10 +14104,10 @@
           "revision": "2026-12-20T14:03:41Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoMemory": {
       "events": {
@@ -14178,13 +14232,43 @@
           "revision": "2026-12-10T21:13:53Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoMind": {
       "events": {
+        "PyAutoLabs/PyAutoMind#648:opened": {
+          "id": "PyAutoLabs/PyAutoMind#648:opened",
+          "task": "PyAutoLabs/PyAutoMind#648",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-20T18:01:31Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "policy: point hpc_ral.md at the shift RAL packet rules (phase 5)",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/648"
+        },
+        "PyAutoLabs/PyAutoMind#647:merged": {
+          "id": "PyAutoLabs/PyAutoMind#647:merged",
+          "task": "PyAutoLabs/PyAutoMind#647",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-20T16:41:06Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "epic: phase 15 review fixes (15b entry, Blocked-by, planner caveat)",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/647"
+        },
+        "PyAutoLabs/PyAutoMind#647:opened": {
+          "id": "PyAutoLabs/PyAutoMind#647:opened",
+          "task": "PyAutoLabs/PyAutoMind#647",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-20T16:28:48Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "epic: phase 15 review fixes (15b entry, Blocked-by, planner caveat)",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/647"
+        },
         "PyAutoLabs/PyAutoMind#645:merged": {
           "id": "PyAutoLabs/PyAutoMind#645:merged",
           "task": "PyAutoLabs/PyAutoMind#645",
@@ -15587,12 +15671,26 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T13:15:43Z"
+        },
+        "647": {
+          "title": "epic: phase 15 review fixes (15b entry, Blocked-by, planner caveat)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T16:41:08Z"
+        },
+        "648": {
+          "title": "policy: point hpc_ral.md at the shift RAL packet rules (phase 5)",
+          "is_pr": true,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-20T18:01:31Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoNerves": {
       "events": {
@@ -15818,13 +15916,63 @@
           "revision": "2026-12-14T16:02:25Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoPulse": {
       "events": {
+        "PyAutoLabs/PyAutoPulse#109:comment-7890498770": {
+          "id": "PyAutoLabs/PyAutoPulse#109:comment-7890498770",
+          "task": "PyAutoLabs/PyAutoPulse#109",
+          "repo": "PyAutoLabs/PyAutoPulse",
+          "time": "2026-12-20T16:41:21Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "fix: Adaptation review findings in Pulse, Insight and Mind",
+          "url": "https://github.com/PyAutoLabs/PyAutoPulse/issues/109#issuecomment-7890498770"
+        },
+        "PyAutoLabs/PyAutoPulse#109:closed": {
+          "id": "PyAutoLabs/PyAutoPulse#109:closed",
+          "task": "PyAutoLabs/PyAutoPulse#109",
+          "repo": "PyAutoLabs/PyAutoPulse",
+          "time": "2026-12-20T16:39:05Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "fix: Adaptation review findings in Pulse, Insight and Mind",
+          "url": "https://github.com/PyAutoLabs/PyAutoPulse/issues/109"
+        },
+        "PyAutoLabs/PyAutoPulse#110:merged": {
+          "id": "PyAutoLabs/PyAutoPulse#110:merged",
+          "task": "PyAutoLabs/PyAutoPulse#110",
+          "repo": "PyAutoLabs/PyAutoPulse",
+          "time": "2026-12-20T16:39:04Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: optimal records need a designation; typed card and proposal checks",
+          "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/110"
+        },
+        "PyAutoLabs/PyAutoPulse#110:opened": {
+          "id": "PyAutoLabs/PyAutoPulse#110:opened",
+          "task": "PyAutoLabs/PyAutoPulse#110",
+          "repo": "PyAutoLabs/PyAutoPulse",
+          "time": "2026-12-20T16:28:44Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: optimal records need a designation; typed card and proposal checks",
+          "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/110"
+        },
+        "PyAutoLabs/PyAutoPulse#109:opened": {
+          "id": "PyAutoLabs/PyAutoPulse#109:opened",
+          "task": "PyAutoLabs/PyAutoPulse#109",
+          "repo": "PyAutoLabs/PyAutoPulse",
+          "time": "2026-12-20T16:21:32Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "fix: Adaptation review findings in Pulse, Insight and Mind",
+          "url": "https://github.com/PyAutoLabs/PyAutoPulse/issues/109"
+        },
         "PyAutoLabs/PyAutoPulse#107:comment-7888373161": {
           "id": "PyAutoLabs/PyAutoPulse#107:comment-7888373161",
           "task": "PyAutoLabs/PyAutoPulse#107",
@@ -16183,12 +16331,26 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T14:23:20Z"
+        },
+        "110": {
+          "title": "fix: optimal records need a designation; typed card and proposal checks",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T16:39:06Z"
+        },
+        "109": {
+          "title": "fix: Adaptation review findings in Pulse, Insight and Mind",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T16:41:21Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoReduce": {
       "events": {
@@ -18682,18 +18844,18 @@
           "revision": "2026-12-20T10:13:33Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoScientist": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autocti_assistant": {
       "events": {
@@ -18791,18 +18953,18 @@
           "revision": "2026-12-08T17:42:23Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autocti_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autocti_workspace": {
       "events": {
@@ -18974,10 +19136,10 @@
           "revision": "2026-12-03T12:14:18Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autocti_workspace_test": {
       "events": {
@@ -19038,10 +19200,10 @@
           "revision": "2026-12-02T09:39:36Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autofit_assistant": {
       "events": {
@@ -19102,13 +19264,33 @@
           "revision": "2026-11-25T17:29:23Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autofit_inference": {
       "events": {
+        "PyAutoLabs/autofit_inference#22:opened": {
+          "id": "PyAutoLabs/autofit_inference#22:opened",
+          "task": "PyAutoLabs/autofit_inference#22",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-20T17:34:43Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: hpc/sync act submit for campaign files, logged in actions.log",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/pull/22"
+        },
+        "PyAutoLabs/autofit_inference#21:merged": {
+          "id": "PyAutoLabs/autofit_inference#21:merged",
+          "task": "PyAutoLabs/autofit_inference#21",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-20T14:46:09Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "docs: a results PR merged at /prm counts as the human reading results",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/pull/21"
+        },
         "PyAutoLabs/autofit_inference#21:opened": {
           "id": "PyAutoLabs/autofit_inference#21:opened",
           "task": "PyAutoLabs/autofit_inference#21",
@@ -19125,14 +19307,21 @@
           "title": "docs: a results PR merged at /prm counts as the human reading results",
           "is_pr": true,
           "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T14:46:11Z"
+        },
+        "22": {
+          "title": "feat: hpc/sync act submit for campaign files, logged in actions.log",
+          "is_pr": true,
+          "issue": null,
           "state": "open",
-          "revision": "2026-12-20T14:14:04Z"
+          "revision": "2026-12-20T18:50:20Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autofit_profiling": {
       "events": {
@@ -19871,18 +20060,18 @@
           "revision": "2026-11-25T21:51:11Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autofit_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autofit_workspace": {
       "events": {
@@ -19990,18 +20179,18 @@
           "revision": "2026-12-10T19:01:42Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autofit_workspace_developer": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autofit_workspace_test": {
       "events": {
@@ -20362,10 +20551,10 @@
           "revision": "2026-12-19T10:11:33Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autogalaxy_assistant": {
       "events": {
@@ -20453,10 +20642,10 @@
           "revision": "2026-12-08T17:42:19Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autogalaxy_visualization": {
       "events": {
@@ -20490,10 +20679,10 @@
           "revision": "2026-12-14T20:49:13Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autogalaxy_workspace": {
       "events": {
@@ -20827,10 +21016,10 @@
           "revision": "2026-12-17T20:44:24Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autogalaxy_workspace_test": {
       "events": {
@@ -21073,10 +21262,10 @@
           "revision": "2026-12-11T20:53:13Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autolens_assistant": {
       "events": {
@@ -21908,13 +22097,53 @@
           "revision": "2026-12-11T15:47:08Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autolens_inference": {
       "events": {
+        "PyAutoLabs/autolens_inference#88:opened": {
+          "id": "PyAutoLabs/autolens_inference#88:opened",
+          "task": "PyAutoLabs/autolens_inference#88",
+          "repo": "PyAutoLabs/autolens_inference",
+          "time": "2026-12-20T17:34:40Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: hpc/sync act submit for campaign files, logged in actions.log",
+          "url": "https://github.com/PyAutoLabs/autolens_inference/pull/88"
+        },
+        "PyAutoLabs/autolens_inference#86:comment-7888724559": {
+          "id": "PyAutoLabs/autolens_inference#86:comment-7888724559",
+          "task": "PyAutoLabs/autolens_inference#86",
+          "repo": "PyAutoLabs/autolens_inference",
+          "time": "2026-12-20T14:46:39Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "docs: a results PR merged at /prm counts as the human reading results",
+          "url": "https://github.com/PyAutoLabs/autolens_inference/issues/86#issuecomment-7888724559"
+        },
+        "PyAutoLabs/autolens_inference#86:closed": {
+          "id": "PyAutoLabs/autolens_inference#86:closed",
+          "task": "PyAutoLabs/autolens_inference#86",
+          "repo": "PyAutoLabs/autolens_inference",
+          "time": "2026-12-20T14:46:17Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "docs: a results PR merged at /prm counts as the human reading results",
+          "url": "https://github.com/PyAutoLabs/autolens_inference/issues/86"
+        },
+        "PyAutoLabs/autolens_inference#87:merged": {
+          "id": "PyAutoLabs/autolens_inference#87:merged",
+          "task": "PyAutoLabs/autolens_inference#87",
+          "repo": "PyAutoLabs/autolens_inference",
+          "time": "2026-12-20T14:46:16Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "docs: a results PR merged at /prm counts as the human reading results",
+          "url": "https://github.com/PyAutoLabs/autolens_inference/pull/87"
+        },
         "PyAutoLabs/autolens_inference#87:opened": {
           "id": "PyAutoLabs/autolens_inference#87:opened",
           "task": "PyAutoLabs/autolens_inference#87",
@@ -22305,21 +22534,28 @@
           "title": "docs: a results PR merged at /prm counts as the human reading results",
           "is_pr": true,
           "issue": 86,
-          "state": "open",
-          "revision": "2026-12-20T14:14:32Z"
+          "state": "closed",
+          "revision": "2026-12-20T14:46:19Z"
         },
         "86": {
           "title": "docs: a results PR merged at /prm counts as the human reading results",
           "is_pr": false,
           "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T14:46:39Z"
+        },
+        "88": {
+          "title": "feat: hpc/sync act submit for campaign files, logged in actions.log",
+          "is_pr": true,
+          "issue": null,
           "state": "open",
-          "revision": "2026-12-20T14:14:34Z"
+          "revision": "2026-12-20T18:49:44Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autolens_profiling": {
       "events": {
@@ -22525,7 +22761,7 @@
           "revision": "2026-11-25T16:25:06Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T10:29:36Z"
@@ -22680,10 +22916,10 @@
           "revision": "2026-12-14T20:50:36Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autolens_workspace": {
       "events": {
@@ -25198,10 +25434,10 @@
           "revision": "2026-12-17T22:16:00Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autolens_workspace_developer": {
       "events": {
@@ -25272,10 +25508,10 @@
           "revision": "2026-12-11T12:00:19Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autolens_workspace_test": {
       "events": {
@@ -26185,10 +26421,10 @@
           "revision": "2026-12-17T19:25:51Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/autoreduce_workspace": {
       "events": {
@@ -27021,10 +27257,10 @@
           "revision": "2026-12-17T22:16:04Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/euclid_strong_lens_modeling_pipeline": {
       "events": {
@@ -27701,10 +27937,10 @@
           "revision": "2026-12-19T10:11:40Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/pyauto_results_site": {
       "status": "unavailable",
@@ -27715,10 +27951,10 @@
     "PyAutoLabs/pyautolabs.github.io": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "Jammy2211/euclid_assistant": {
       "status": "unavailable",
@@ -27735,10 +27971,10 @@
     "PyAutoLabs/HowToFit": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/HowToGalaxy": {
       "events": {
@@ -27853,10 +28089,10 @@
           "revision": "2026-12-08T16:56:37Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/HowToLens": {
       "events": {
@@ -28052,10 +28288,10 @@
           "revision": "2026-12-14T16:45:42Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoArray": {
       "events": {
@@ -30196,13 +30432,153 @@
           "revision": "2026-12-20T11:45:46Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoBrain": {
       "events": {
+        "PyAutoLabs/PyAutoBrain#874:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#874:opened",
+          "task": "PyAutoLabs/PyAutoBrain#874",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T17:41:04Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: shared RAL packets, /go, counted allowance, ral-breach reflex (phase 5)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/874"
+        },
+        "PyAutoLabs/PyAutoBrain#873:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#873:opened",
+          "task": "PyAutoLabs/PyAutoBrain#873",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T17:17:42Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: phase 5 — shared RAL packets, /go, counted allowance, RAL reflex",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/873"
+        },
+        "PyAutoLabs/PyAutoBrain#871:comment-7890641557": {
+          "id": "PyAutoLabs/PyAutoBrain#871:comment-7890641557",
+          "task": "PyAutoLabs/PyAutoBrain#871",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:50:39Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: Adaptation campaign step executor, card to results PR and back (phase 15d)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/871#issuecomment-7890641557"
+        },
+        "PyAutoLabs/PyAutoBrain#871:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#871:closed",
+          "task": "PyAutoLabs/PyAutoBrain#871",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:50:17Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: Adaptation campaign step executor, card to results PR and back (phase 15d)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/871"
+        },
+        "PyAutoLabs/PyAutoBrain#872:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#872:merged",
+          "task": "PyAutoLabs/PyAutoBrain#872",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:50:16Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: Adaptation campaign step executor + Astra review fixes (phase 15d)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/872"
+        },
+        "PyAutoLabs/PyAutoBrain#871:comment-7890551256": {
+          "id": "PyAutoLabs/PyAutoBrain#871:comment-7890551256",
+          "task": "PyAutoLabs/PyAutoBrain#871",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:44:45Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: Adaptation campaign step executor, card to results PR and back (phase 15d)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/871#issuecomment-7890551256"
+        },
+        "PyAutoLabs/PyAutoBrain#872:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#872:opened",
+          "task": "PyAutoLabs/PyAutoBrain#872",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:44:29Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: Adaptation campaign step executor + Astra review fixes (phase 15d)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/872"
+        },
+        "PyAutoLabs/PyAutoBrain#871:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#871:opened",
+          "task": "PyAutoLabs/PyAutoBrain#871",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:13:18Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: Adaptation campaign step executor, card to results PR and back (phase 15d)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/871"
+        },
+        "PyAutoLabs/PyAutoBrain#869:comment-7889887757": {
+          "id": "PyAutoLabs/PyAutoBrain#869:comment-7889887757",
+          "task": "PyAutoLabs/PyAutoBrain#869",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:02:04Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: Adaptation process module goes live in shift briefs (phase 15c)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/869#issuecomment-7889887757"
+        },
+        "PyAutoLabs/PyAutoBrain#869:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#869:closed",
+          "task": "PyAutoLabs/PyAutoBrain#869",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:01:33Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: Adaptation process module goes live in shift briefs (phase 15c)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/869"
+        },
+        "PyAutoLabs/PyAutoBrain#870:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#870:merged",
+          "task": "PyAutoLabs/PyAutoBrain#870",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T16:01:32Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: Adaptation process module goes live in shift briefs (phase 15c)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/870"
+        },
+        "PyAutoLabs/PyAutoBrain#869:comment-7889786703": {
+          "id": "PyAutoLabs/PyAutoBrain#869:comment-7889786703",
+          "task": "PyAutoLabs/PyAutoBrain#869",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T15:55:33Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: Adaptation process module goes live in shift briefs (phase 15c)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/869#issuecomment-7889786703"
+        },
+        "PyAutoLabs/PyAutoBrain#870:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#870:opened",
+          "task": "PyAutoLabs/PyAutoBrain#870",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T15:55:16Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: Adaptation process module goes live in shift briefs (phase 15c)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/870"
+        },
+        "PyAutoLabs/PyAutoBrain#869:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#869:opened",
+          "task": "PyAutoLabs/PyAutoBrain#869",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-20T15:27:55Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: Adaptation process module goes live in shift briefs (phase 15c)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/869"
+        },
         "PyAutoLabs/PyAutoBrain#868:merged": {
           "id": "PyAutoLabs/PyAutoBrain#868:merged",
           "task": "PyAutoLabs/PyAutoBrain#868",
@@ -36091,20 +36467,62 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T13:40:34Z"
+        },
+        "870": {
+          "title": "feat: Adaptation process module goes live in shift briefs (phase 15c)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T16:01:34Z"
+        },
+        "869": {
+          "title": "feat: Adaptation process module goes live in shift briefs (phase 15c)",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T16:02:04Z"
+        },
+        "872": {
+          "title": "feat: Adaptation campaign step executor + Astra review fixes (phase 15d)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T16:50:18Z"
+        },
+        "871": {
+          "title": "feat: Adaptation campaign step executor, card to results PR and back (phase 15d)",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-20T16:50:39Z"
+        },
+        "873": {
+          "title": "feat: phase 5 — shared RAL packets, /go, counted allowance, RAL reflex",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-20T17:41:06Z"
+        },
+        "874": {
+          "title": "feat: shared RAL packets, /go, counted allowance, ral-breach reflex (phase 5)",
+          "is_pr": true,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-20T18:28:14Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoBroca": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoCTI": {
       "events": {
@@ -36229,10 +36647,10 @@
           "revision": "2026-12-14T09:07:17Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     },
     "PyAutoLabs/PyAutoCortex": {
       "events": {
@@ -36802,10 +37220,10 @@
           "revision": "2026-12-12T17:04:52Z"
         }
       },
-      "checked": "2026-12-20T14:37:31Z",
+      "checked": "2026-12-20T18:49:52Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-20T14:37:31Z"
+      "cursor": "2026-12-20T18:49:52Z"
     }
   },
   "next": 10,
