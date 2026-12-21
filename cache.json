@@ -80,18 +80,18 @@
           "revision": "2026-11-30T08:44:18Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoEars": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoEyes": {
       "events": {
@@ -179,13 +179,33 @@
           "revision": "2026-11-25T13:06:25Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T20:07:37Z"
     },
     "PyAutoLabs/PyAutoFit": {
       "events": {
+        "PyAutoLabs/PyAutoFit#1888:opened": {
+          "id": "PyAutoLabs/PyAutoFit#1888:opened",
+          "task": "PyAutoLabs/PyAutoFit#1888",
+          "repo": "PyAutoLabs/PyAutoFit",
+          "time": "2026-12-21T16:31:31Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "test: prior-exit coverage audit across searches (after Prodigy)",
+          "url": "https://github.com/PyAutoLabs/PyAutoFit/issues/1888"
+        },
+        "PyAutoLabs/PyAutoFit#1884:comment-7910397147": {
+          "id": "PyAutoLabs/PyAutoFit#1884:comment-7910397147",
+          "task": "PyAutoLabs/PyAutoFit#1884",
+          "repo": "PyAutoLabs/PyAutoFit",
+          "time": "2026-12-21T11:22:13Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "refactor: split Fitness.batch_size into lh_batch_size and latent_batch_size",
+          "url": "https://github.com/PyAutoLabs/PyAutoFit/issues/1884#issuecomment-7910397147"
+        },
         "PyAutoLabs/PyAutoFit#1884:closed": {
           "id": "PyAutoLabs/PyAutoFit#1884:closed",
           "task": "PyAutoLabs/PyAutoFit#1884",
@@ -3666,7 +3686,7 @@
           "is_pr": false,
           "issue": null,
           "state": "closed",
-          "revision": "2026-12-19T12:17:56Z"
+          "revision": "2026-12-21T11:22:13Z"
         },
         "1886": {
           "title": "feat: model figures draw relations on tuple components",
@@ -3681,15 +3701,62 @@
           "issue": 1886,
           "state": "closed",
           "revision": "2026-12-20T03:44:42Z"
+        },
+        "1888": {
+          "title": "test: prior-exit coverage audit across searches (after Prodigy)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:31:31Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoGalaxy": {
       "events": {
+        "PyAutoLabs/PyAutoGalaxy#897:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#897:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#897",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-12-21T16:34:09Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "maint: test_m200 gradients 'slowed' warn is a JAX cache miss, not a regression (verdict)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/897"
+        },
+        "PyAutoLabs/PyAutoGalaxy#896:comment-7919062683": {
+          "id": "PyAutoLabs/PyAutoGalaxy#896:comment-7919062683",
+          "task": "PyAutoLabs/PyAutoGalaxy#896",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-12-21T16:28:36Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: combined-profile effective Einstein radius (mean convergence = 1)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/896#issuecomment-7919062683"
+        },
+        "PyAutoLabs/PyAutoGalaxy#896:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#896:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#896",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-12-21T16:17:58Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: combined-profile effective Einstein radius (mean convergence = 1)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/896"
+        },
+        "PyAutoLabs/PyAutoGalaxy#895:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#895:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#895",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2026-12-21T15:48:03Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: combined-profile effective Einstein radius (mean convergence = 1)",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/895"
+        },
         "PyAutoLabs/PyAutoGalaxy#892:comment-7865185644": {
           "id": "PyAutoLabs/PyAutoGalaxy#892:comment-7865185644",
           "task": "PyAutoLabs/PyAutoGalaxy#892",
@@ -9019,12 +9086,33 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T03:44:45Z"
+        },
+        "895": {
+          "title": "feat: combined-profile effective Einstein radius (mean convergence = 1)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:18:00Z"
+        },
+        "896": {
+          "title": "feat: combined-profile effective Einstein radius (mean convergence = 1)",
+          "is_pr": true,
+          "issue": 895,
+          "state": "open",
+          "revision": "2026-12-21T16:28:36Z"
+        },
+        "897": {
+          "title": "maint: test_m200 gradients 'slowed' warn is a JAX cache miss, not a regression (verdict)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:34:09Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoGut": {
       "events": {
@@ -9058,10 +9146,10 @@
           "revision": "2026-12-10T21:05:04Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoHands": {
       "events": {
@@ -9546,13 +9634,43 @@
           "revision": "2026-12-20T11:44:17Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoHeart": {
       "events": {
+        "PyAutoLabs/PyAutoHeart#410:opened": {
+          "id": "PyAutoLabs/PyAutoHeart#410:opened",
+          "task": "PyAutoLabs/PyAutoHeart#410",
+          "repo": "PyAutoLabs/PyAutoHeart",
+          "time": "2026-12-21T16:02:14Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix(smoke): lock the environment and output/ while a run uses them",
+          "url": "https://github.com/PyAutoLabs/PyAutoHeart/pull/410"
+        },
+        "PyAutoLabs/PyAutoHeart#409:opened": {
+          "id": "PyAutoLabs/PyAutoHeart#409:opened",
+          "task": "PyAutoLabs/PyAutoHeart#409",
+          "repo": "PyAutoLabs/PyAutoHeart",
+          "time": "2026-12-21T15:53:59Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "fix(smoke): lock the environment and output/ while a run uses them",
+          "url": "https://github.com/PyAutoLabs/PyAutoHeart/issues/409"
+        },
+        "PyAutoLabs/PyAutoHeart#408:closed": {
+          "id": "PyAutoLabs/PyAutoHeart#408:closed",
+          "task": "PyAutoLabs/PyAutoHeart#408",
+          "repo": "PyAutoLabs/PyAutoHeart",
+          "time": "2026-12-21T12:35:04Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "[heart-health] Degraded ecosystem health",
+          "url": "https://github.com/PyAutoLabs/PyAutoHeart/issues/408"
+        },
         "PyAutoLabs/PyAutoHeart#408:opened": {
           "id": "PyAutoLabs/PyAutoHeart#408:opened",
           "task": "PyAutoLabs/PyAutoHeart#408",
@@ -10812,16 +10930,6 @@
           "summary": "Task closed",
           "title": "[heart-health] Degraded ecosystem health",
           "url": "https://github.com/PyAutoLabs/PyAutoHeart/issues/360"
-        },
-        "PyAutoLabs/PyAutoHeart#360:opened": {
-          "id": "PyAutoLabs/PyAutoHeart#360:opened",
-          "task": "PyAutoLabs/PyAutoHeart#360",
-          "repo": "PyAutoLabs/PyAutoHeart",
-          "time": "2026-11-21T13:14:54Z",
-          "kind": "opened",
-          "summary": "Task opened",
-          "title": "[heart-health] Degraded ecosystem health",
-          "url": "https://github.com/PyAutoLabs/PyAutoHeart/issues/360"
         }
       },
       "tasks": {
@@ -11165,17 +11273,51 @@
           "title": "[heart-health] Degraded ecosystem health",
           "is_pr": false,
           "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T12:35:04Z"
+        },
+        "409": {
+          "title": "fix(smoke): lock the environment and output/ while a run uses them",
+          "is_pr": false,
+          "issue": null,
           "state": "open",
-          "revision": "2026-12-21T03:05:22Z"
+          "revision": "2026-12-21T16:02:15Z"
+        },
+        "410": {
+          "title": "fix(smoke): lock the environment and output/ while a run uses them",
+          "is_pr": true,
+          "issue": 409,
+          "state": "open",
+          "revision": "2026-12-21T16:02:16Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoInsight": {
       "events": {
+        "PyAutoLabs/PyAutoInsight#55:merged": {
+          "id": "PyAutoLabs/PyAutoInsight#55:merged",
+          "task": "PyAutoLabs/PyAutoInsight#55",
+          "repo": "PyAutoLabs/PyAutoInsight",
+          "time": "2026-12-21T09:45:35Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: gaussian-x3-release-drift campaign and its local card (first live Adaptation campaign)",
+          "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/55"
+        },
+        "PyAutoLabs/PyAutoInsight#55:opened": {
+          "id": "PyAutoLabs/PyAutoInsight#55:opened",
+          "task": "PyAutoLabs/PyAutoInsight#55",
+          "repo": "PyAutoLabs/PyAutoInsight",
+          "time": "2026-12-21T09:16:36Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: gaussian-x3-release-drift campaign and its local card (first live Adaptation campaign)",
+          "url": "https://github.com/PyAutoLabs/PyAutoInsight/pull/55"
+        },
         "PyAutoLabs/PyAutoInsight#54:merged": {
           "id": "PyAutoLabs/PyAutoInsight#54:merged",
           "task": "PyAutoLabs/PyAutoInsight#54",
@@ -11484,15 +11626,42 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T21:33:51Z"
+        },
+        "55": {
+          "title": "feat: gaussian-x3-release-drift campaign and its local card (first live Adaptation campaign)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T09:45:37Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoLens": {
       "events": {
+        "PyAutoLabs/PyAutoLens#950:opened": {
+          "id": "PyAutoLabs/PyAutoLens#950:opened",
+          "task": "PyAutoLabs/PyAutoLens#950",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2026-12-21T16:34:07Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: COOLEST export of MGE lens light and pixelized sources as pixel grids",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/issues/950"
+        },
+        "PyAutoLabs/PyAutoLens#949:opened": {
+          "id": "PyAutoLabs/PyAutoLens#949:opened",
+          "task": "PyAutoLabs/PyAutoLens#949",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2026-12-21T16:18:22Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: Tracer.einstein_radius_via_mean_convergence_from",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/949"
+        },
         "PyAutoLabs/PyAutoLens#948:merged": {
           "id": "PyAutoLabs/PyAutoLens#948:merged",
           "task": "PyAutoLabs/PyAutoLens#948",
@@ -14173,12 +14342,26 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T14:03:41Z"
+        },
+        "949": {
+          "title": "feat: Tracer.einstein_radius_via_mean_convergence_from",
+          "is_pr": true,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:28:42Z"
+        },
+        "950": {
+          "title": "feat: COOLEST export of MGE lens light and pixelized sources as pixel grids",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:34:07Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoMemory": {
       "events": {
@@ -14303,13 +14486,33 @@
           "revision": "2026-12-10T21:13:53Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoMind": {
       "events": {
+        "PyAutoLabs/PyAutoMind#651:opened": {
+          "id": "PyAutoLabs/PyAutoMind#651:opened",
+          "task": "PyAutoLabs/PyAutoMind#651",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-21T15:34:24Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "Shift 2026-12-21-pm (review at 2026-12-21T17:30Z)",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/issues/651"
+        },
+        "PyAutoLabs/PyAutoMind#650:opened": {
+          "id": "PyAutoLabs/PyAutoMind#650:opened",
+          "task": "PyAutoLabs/PyAutoMind#650",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-21T10:39:31Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "Shift 2026-12-21-am (review at 2026-12-21T11:44:00Z)",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/issues/650"
+        },
         "PyAutoLabs/PyAutoMind#649:merged": {
           "id": "PyAutoLabs/PyAutoMind#649:merged",
           "task": "PyAutoLabs/PyAutoMind#649",
@@ -15793,12 +15996,26 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T20:11:49Z"
+        },
+        "650": {
+          "title": "Shift 2026-12-21-am (review at 2026-12-21T11:44:00Z)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T12:08:41Z"
+        },
+        "651": {
+          "title": "Shift 2026-12-21-pm (review at 2026-12-21T17:30Z)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:46:43Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoNerves": {
       "events": {
@@ -16024,10 +16241,10 @@
           "revision": "2026-12-14T16:02:25Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoPulse": {
       "events": {
@@ -16509,10 +16726,10 @@
           "revision": "2026-12-20T21:33:47Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoReduce": {
       "events": {
@@ -19006,18 +19223,18 @@
           "revision": "2026-12-20T10:13:33Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoScientist": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autocti_assistant": {
       "events": {
@@ -19115,18 +19332,18 @@
           "revision": "2026-12-08T17:42:23Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autocti_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autocti_workspace": {
       "events": {
@@ -19298,10 +19515,10 @@
           "revision": "2026-12-03T12:14:18Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autocti_workspace_test": {
       "events": {
@@ -19362,10 +19579,10 @@
           "revision": "2026-12-02T09:39:36Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autofit_assistant": {
       "events": {
@@ -19426,13 +19643,83 @@
           "revision": "2026-11-25T17:29:23Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autofit_inference": {
       "events": {
+        "PyAutoLabs/autofit_inference#25:merged": {
+          "id": "PyAutoLabs/autofit_inference#25:merged",
+          "task": "PyAutoLabs/autofit_inference#25",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-21T12:47:52Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "results: NSS 50-step blend release check at PyAutoFit 2026.12.20.1 (pilot, 12/22 accepted)",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/pull/25"
+        },
+        "PyAutoLabs/autofit_inference#25:opened": {
+          "id": "PyAutoLabs/autofit_inference#25:opened",
+          "task": "PyAutoLabs/autofit_inference#25",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-21T12:07:31Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "results: NSS 50-step blend release check at PyAutoFit 2026.12.20.1 (pilot, 12/22 accepted)",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/pull/25"
+        },
+        "PyAutoLabs/autofit_inference#23:comment-7907758656": {
+          "id": "PyAutoLabs/autofit_inference#23:comment-7907758656",
+          "task": "PyAutoLabs/autofit_inference#23",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-21T09:33:08Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "feat: --release-check mode for wave-2 search cells off the pin",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/issues/23#issuecomment-7907758656"
+        },
+        "PyAutoLabs/autofit_inference#23:closed": {
+          "id": "PyAutoLabs/autofit_inference#23:closed",
+          "task": "PyAutoLabs/autofit_inference#23",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-21T09:32:43Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: --release-check mode for wave-2 search cells off the pin",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/issues/23"
+        },
+        "PyAutoLabs/autofit_inference#24:merged": {
+          "id": "PyAutoLabs/autofit_inference#24:merged",
+          "task": "PyAutoLabs/autofit_inference#24",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-21T09:32:42Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: --release-check mode for wave-2 search cells off the pin",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/pull/24"
+        },
+        "PyAutoLabs/autofit_inference#24:opened": {
+          "id": "PyAutoLabs/autofit_inference#24:opened",
+          "task": "PyAutoLabs/autofit_inference#24",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-21T09:29:03Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: --release-check mode for wave-2 search cells off the pin",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/pull/24"
+        },
+        "PyAutoLabs/autofit_inference#23:opened": {
+          "id": "PyAutoLabs/autofit_inference#23:opened",
+          "task": "PyAutoLabs/autofit_inference#23",
+          "repo": "PyAutoLabs/autofit_inference",
+          "time": "2026-12-21T09:12:58Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: --release-check mode for wave-2 search cells off the pin",
+          "url": "https://github.com/PyAutoLabs/autofit_inference/issues/23"
+        },
         "PyAutoLabs/autofit_inference#22:merged": {
           "id": "PyAutoLabs/autofit_inference#22:merged",
           "task": "PyAutoLabs/autofit_inference#22",
@@ -19488,15 +19775,56 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T18:59:52Z"
+        },
+        "24": {
+          "title": "feat: --release-check mode for wave-2 search cells off the pin",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T09:32:44Z"
+        },
+        "23": {
+          "title": "feat: --release-check mode for wave-2 search cells off the pin",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T09:33:08Z"
+        },
+        "25": {
+          "title": "results: NSS 50-step blend release check at PyAutoFit 2026.12.20.1 (pilot, 12/22 accepted)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T12:47:56Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autofit_profiling": {
       "events": {
+        "PyAutoLabs/autofit_profiling#45:opened": {
+          "id": "PyAutoLabs/autofit_profiling#45:opened",
+          "task": "PyAutoLabs/autofit_profiling#45",
+          "repo": "PyAutoLabs/autofit_profiling",
+          "time": "2026-12-21T15:49:25Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix(activate): keep HPC TMPDIR off /tmp (phase B)",
+          "url": "https://github.com/PyAutoLabs/autofit_profiling/pull/45"
+        },
+        "PyAutoLabs/autofit_profiling#44:opened": {
+          "id": "PyAutoLabs/autofit_profiling#44:opened",
+          "task": "PyAutoLabs/autofit_profiling#44",
+          "repo": "PyAutoLabs/autofit_profiling",
+          "time": "2026-12-21T15:47:12Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "maint: keep HPC TMPDIR off /tmp in the remaining activate.sh (phase B)",
+          "url": "https://github.com/PyAutoLabs/autofit_profiling/issues/44"
+        },
         "PyAutoLabs/autofit_profiling#32:closed": {
           "id": "PyAutoLabs/autofit_profiling#32:closed",
           "task": "PyAutoLabs/autofit_profiling#32",
@@ -20230,20 +20558,34 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-11-25T21:51:11Z"
+        },
+        "44": {
+          "title": "maint: keep HPC TMPDIR off /tmp in the remaining activate.sh (phase B)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T15:47:12Z"
+        },
+        "45": {
+          "title": "fix(activate): keep HPC TMPDIR off /tmp (phase B)",
+          "is_pr": true,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T15:49:25Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autofit_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autofit_workspace": {
       "events": {
@@ -20351,21 +20693,61 @@
           "revision": "2026-12-10T19:01:42Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autofit_workspace_developer": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autofit_workspace_test": {
       "events": {
+        "PyAutoLabs/autofit_workspace_test#134:opened": {
+          "id": "PyAutoLabs/autofit_workspace_test#134:opened",
+          "task": "PyAutoLabs/autofit_workspace_test#134",
+          "repo": "PyAutoLabs/autofit_workspace_test",
+          "time": "2026-12-21T15:54:33Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "test: graphical/ep_exact.py passes and comes off no_run",
+          "url": "https://github.com/PyAutoLabs/autofit_workspace_test/pull/134"
+        },
+        "PyAutoLabs/autofit_workspace_test#133:opened": {
+          "id": "PyAutoLabs/autofit_workspace_test#133:opened",
+          "task": "PyAutoLabs/autofit_workspace_test#133",
+          "repo": "PyAutoLabs/autofit_workspace_test",
+          "time": "2026-12-21T15:52:59Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "test: graphical/ep_exact.py passes; take it off no_run",
+          "url": "https://github.com/PyAutoLabs/autofit_workspace_test/issues/133"
+        },
+        "PyAutoLabs/autofit_workspace_test#132:merged": {
+          "id": "PyAutoLabs/autofit_workspace_test#132:merged",
+          "task": "PyAutoLabs/autofit_workspace_test#132",
+          "repo": "PyAutoLabs/autofit_workspace_test",
+          "time": "2026-12-21T14:46:59Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: pytrees round-trip via public jax.tree_util (jax 0.12.2 removed _registry)",
+          "url": "https://github.com/PyAutoLabs/autofit_workspace_test/pull/132"
+        },
+        "PyAutoLabs/autofit_workspace_test#132:opened": {
+          "id": "PyAutoLabs/autofit_workspace_test#132:opened",
+          "task": "PyAutoLabs/autofit_workspace_test#132",
+          "repo": "PyAutoLabs/autofit_workspace_test",
+          "time": "2026-12-21T14:26:35Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: pytrees round-trip via public jax.tree_util (jax 0.12.2 removed _registry)",
+          "url": "https://github.com/PyAutoLabs/autofit_workspace_test/pull/132"
+        },
         "PyAutoLabs/autofit_workspace_test#128:comment-7865186112": {
           "id": "PyAutoLabs/autofit_workspace_test#128:comment-7865186112",
           "task": "PyAutoLabs/autofit_workspace_test#128",
@@ -20721,12 +21103,33 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-19T10:11:33Z"
+        },
+        "132": {
+          "title": "fix: pytrees round-trip via public jax.tree_util (jax 0.12.2 removed _registry)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T14:47:02Z"
+        },
+        "134": {
+          "title": "test: graphical/ep_exact.py passes and comes off no_run",
+          "is_pr": true,
+          "issue": 133,
+          "state": "open",
+          "revision": "2026-12-21T15:54:33Z"
+        },
+        "133": {
+          "title": "test: graphical/ep_exact.py passes; take it off no_run",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T15:54:36Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autogalaxy_assistant": {
       "events": {
@@ -20814,10 +21217,10 @@
           "revision": "2026-12-08T17:42:19Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autogalaxy_visualization": {
       "events": {
@@ -20851,10 +21254,10 @@
           "revision": "2026-12-14T20:49:13Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autogalaxy_workspace": {
       "events": {
@@ -21188,10 +21591,10 @@
           "revision": "2026-12-17T20:44:24Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autogalaxy_workspace_test": {
       "events": {
@@ -21434,13 +21837,33 @@
           "revision": "2026-12-11T20:53:13Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autolens_assistant": {
       "events": {
+        "PyAutoLabs/autolens_assistant#214:opened": {
+          "id": "PyAutoLabs/autolens_assistant#214:opened",
+          "task": "PyAutoLabs/autolens_assistant#214",
+          "repo": "PyAutoLabs/autolens_assistant",
+          "time": "2026-12-21T16:11:20Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "docs: AI options stub; remove legacy agent-setup pages",
+          "url": "https://github.com/PyAutoLabs/autolens_assistant/pull/214"
+        },
+        "PyAutoLabs/autolens_assistant#213:opened": {
+          "id": "PyAutoLabs/autolens_assistant#213:opened",
+          "task": "PyAutoLabs/autolens_assistant#213",
+          "repo": "PyAutoLabs/autolens_assistant",
+          "time": "2026-12-21T16:07:39Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "docs: AI options stub and legacy agent-setup cleanup",
+          "url": "https://github.com/PyAutoLabs/autolens_assistant/issues/213"
+        },
         "PyAutoLabs/autolens_assistant#211:closed": {
           "id": "PyAutoLabs/autolens_assistant#211:closed",
           "task": "PyAutoLabs/autolens_assistant#211",
@@ -22267,12 +22690,26 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-11T15:47:08Z"
+        },
+        "213": {
+          "title": "docs: AI options stub and legacy agent-setup cleanup",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:11:23Z"
+        },
+        "214": {
+          "title": "docs: AI options stub; remove legacy agent-setup pages",
+          "is_pr": true,
+          "issue": 213,
+          "state": "open",
+          "revision": "2026-12-21T16:11:25Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autolens_inference": {
       "events": {
@@ -22734,10 +23171,10 @@
           "revision": "2026-12-20T18:56:21Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autolens_profiling": {
       "events": {
@@ -22943,7 +23380,7 @@
           "revision": "2026-11-25T16:25:06Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T10:29:36Z"
@@ -23098,13 +23535,43 @@
           "revision": "2026-12-14T20:50:36Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autolens_workspace": {
       "events": {
+        "PyAutoLabs/autolens_workspace#758:opened": {
+          "id": "PyAutoLabs/autolens_workspace#758:opened",
+          "task": "PyAutoLabs/autolens_workspace#758",
+          "repo": "PyAutoLabs/autolens_workspace",
+          "time": "2026-12-21T16:27:54Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "docs: effective Einstein radius via mean convergence in the lens_calc guide",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/758"
+        },
+        "PyAutoLabs/autolens_workspace#757:comment-7917973465": {
+          "id": "PyAutoLabs/autolens_workspace#757:comment-7917973465",
+          "task": "PyAutoLabs/autolens_workspace#757",
+          "repo": "PyAutoLabs/autolens_workspace",
+          "time": "2026-12-21T15:53:49Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "imaging/start_here 48-start multi-start compile: no longer reproduces (park)",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/757#issuecomment-7917973465"
+        },
+        "PyAutoLabs/autolens_workspace#757:opened": {
+          "id": "PyAutoLabs/autolens_workspace#757:opened",
+          "task": "PyAutoLabs/autolens_workspace#757",
+          "repo": "PyAutoLabs/autolens_workspace",
+          "time": "2026-12-21T15:53:41Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "imaging/start_here 48-start multi-start compile: no longer reproduces (park)",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace/issues/757"
+        },
         "PyAutoLabs/autolens_workspace#753:comment-7836293140": {
           "id": "PyAutoLabs/autolens_workspace#753:comment-7836293140",
           "task": "PyAutoLabs/autolens_workspace#753",
@@ -25614,15 +26081,49 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-17T22:16:00Z"
+        },
+        "757": {
+          "title": "imaging/start_here 48-start multi-start compile: no longer reproduces (park)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T15:53:49Z"
+        },
+        "758": {
+          "title": "docs: effective Einstein radius via mean convergence in the lens_calc guide",
+          "is_pr": true,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:28:43Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autolens_workspace_developer": {
       "events": {
+        "PyAutoLabs/autolens_workspace_developer#151:opened": {
+          "id": "PyAutoLabs/autolens_workspace_developer#151:opened",
+          "task": "PyAutoLabs/autolens_workspace_developer#151",
+          "repo": "PyAutoLabs/autolens_workspace_developer",
+          "time": "2026-12-21T16:24:53Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: jax_profiling pixelization scripts load north-up; re-pin after #682/#756",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_developer/pull/151"
+        },
+        "PyAutoLabs/autolens_workspace_developer#150:opened": {
+          "id": "PyAutoLabs/autolens_workspace_developer#150:opened",
+          "task": "PyAutoLabs/autolens_workspace_developer#150",
+          "repo": "PyAutoLabs/autolens_workspace_developer",
+          "time": "2026-12-21T15:57:18Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "fix: jax_profiling pixelization scripts — north-up HST dataset + re-pin after #756",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_developer/issues/150"
+        },
         "PyAutoLabs/autolens_workspace_developer#148:comment-7619731203": {
           "id": "PyAutoLabs/autolens_workspace_developer#148:comment-7619731203",
           "task": "PyAutoLabs/autolens_workspace_developer#148",
@@ -25688,15 +26189,89 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-11T12:00:19Z"
+        },
+        "151": {
+          "title": "fix: jax_profiling pixelization scripts load north-up; re-pin after #682/#756",
+          "is_pr": true,
+          "issue": 150,
+          "state": "open",
+          "revision": "2026-12-21T16:24:56Z"
+        },
+        "150": {
+          "title": "fix: jax_profiling pixelization scripts — north-up HST dataset + re-pin after #756",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:24:56Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autolens_workspace_test": {
       "events": {
+        "PyAutoLabs/autolens_workspace_test#398:comment-7915999411": {
+          "id": "PyAutoLabs/autolens_workspace_test#398:comment-7915999411",
+          "task": "PyAutoLabs/autolens_workspace_test#398",
+          "repo": "PyAutoLabs/autolens_workspace_test",
+          "time": "2026-12-21T14:47:15Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "fix: workspace sweep red 50778088927 — re-pin #756 adaptive-rectangular values, jax 0.12.2 pytrees",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/398#issuecomment-7915999411"
+        },
+        "PyAutoLabs/autolens_workspace_test#398:closed": {
+          "id": "PyAutoLabs/autolens_workspace_test#398:closed",
+          "task": "PyAutoLabs/autolens_workspace_test#398",
+          "repo": "PyAutoLabs/autolens_workspace_test",
+          "time": "2026-12-21T14:47:04Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "fix: workspace sweep red 50778088927 — re-pin #756 adaptive-rectangular values, jax 0.12.2 pytrees",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/398"
+        },
+        "PyAutoLabs/autolens_workspace_test#399:merged": {
+          "id": "PyAutoLabs/autolens_workspace_test#399:merged",
+          "task": "PyAutoLabs/autolens_workspace_test#399",
+          "repo": "PyAutoLabs/autolens_workspace_test",
+          "time": "2026-12-21T14:47:03Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: re-pin adaptive rectangular likelihoods after PyAutoArray#756 (workspace sweep red)",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_test/pull/399"
+        },
+        "PyAutoLabs/autolens_workspace_test#398:comment-7915382148": {
+          "id": "PyAutoLabs/autolens_workspace_test#398:comment-7915382148",
+          "task": "PyAutoLabs/autolens_workspace_test#398",
+          "repo": "PyAutoLabs/autolens_workspace_test",
+          "time": "2026-12-21T14:26:44Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "fix: workspace sweep red 50778088927 — re-pin #756 adaptive-rectangular values, jax 0.12.2 pytrees",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/398#issuecomment-7915382148"
+        },
+        "PyAutoLabs/autolens_workspace_test#399:opened": {
+          "id": "PyAutoLabs/autolens_workspace_test#399:opened",
+          "task": "PyAutoLabs/autolens_workspace_test#399",
+          "repo": "PyAutoLabs/autolens_workspace_test",
+          "time": "2026-12-21T14:26:24Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: re-pin adaptive rectangular likelihoods after PyAutoArray#756 (workspace sweep red)",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_test/pull/399"
+        },
+        "PyAutoLabs/autolens_workspace_test#398:opened": {
+          "id": "PyAutoLabs/autolens_workspace_test#398:opened",
+          "task": "PyAutoLabs/autolens_workspace_test#398",
+          "repo": "PyAutoLabs/autolens_workspace_test",
+          "time": "2026-12-21T14:10:01Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "fix: workspace sweep red 50778088927 — re-pin #756 adaptive-rectangular values, jax 0.12.2 pytrees",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_test/issues/398"
+        },
         "PyAutoLabs/autolens_workspace_test#397:merged": {
           "id": "PyAutoLabs/autolens_workspace_test#397:merged",
           "task": "PyAutoLabs/autolens_workspace_test#397",
@@ -26601,12 +27176,26 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-17T19:25:51Z"
+        },
+        "399": {
+          "title": "fix: re-pin adaptive rectangular likelihoods after PyAutoArray#756 (workspace sweep red)",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T14:47:07Z"
+        },
+        "398": {
+          "title": "fix: workspace sweep red 50778088927 — re-pin #756 adaptive-rectangular values, jax 0.12.2 pytrees",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T14:47:15Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/autoreduce_workspace": {
       "events": {
@@ -27439,13 +28028,33 @@
           "revision": "2026-12-17T22:16:04Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/euclid_strong_lens_modeling_pipeline": {
       "events": {
+        "PyAutoLabs/euclid_strong_lens_modeling_pipeline#156:opened": {
+          "id": "PyAutoLabs/euclid_strong_lens_modeling_pipeline#156:opened",
+          "task": "PyAutoLabs/euclid_strong_lens_modeling_pipeline#156",
+          "repo": "PyAutoLabs/euclid_strong_lens_modeling_pipeline",
+          "time": "2026-12-21T15:49:33Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix(activate): keep HPC TMPDIR off /tmp (phase B)",
+          "url": "https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/156"
+        },
+        "PyAutoLabs/euclid_strong_lens_modeling_pipeline#155:opened": {
+          "id": "PyAutoLabs/euclid_strong_lens_modeling_pipeline#155:opened",
+          "task": "PyAutoLabs/euclid_strong_lens_modeling_pipeline#155",
+          "repo": "PyAutoLabs/euclid_strong_lens_modeling_pipeline",
+          "time": "2026-12-21T12:43:33Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix(render_north_up): load VIS HDU via load_vis_image in save_segmentation",
+          "url": "https://github.com/PyAutoLabs/euclid_strong_lens_modeling_pipeline/pull/155"
+        },
         "PyAutoLabs/euclid_strong_lens_modeling_pipeline#153:comment-7865186562": {
           "id": "PyAutoLabs/euclid_strong_lens_modeling_pipeline#153:comment-7865186562",
           "task": "PyAutoLabs/euclid_strong_lens_modeling_pipeline#153",
@@ -28117,12 +28726,26 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-19T10:11:40Z"
+        },
+        "155": {
+          "title": "fix(render_north_up): load VIS HDU via load_vis_image in save_segmentation",
+          "is_pr": true,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T12:43:33Z"
+        },
+        "156": {
+          "title": "fix(activate): keep HPC TMPDIR off /tmp (phase B)",
+          "is_pr": true,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T15:49:33Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/pyauto_results_site": {
       "status": "unavailable",
@@ -28133,10 +28756,10 @@
     "PyAutoLabs/pyautolabs.github.io": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "Jammy2211/euclid_assistant": {
       "status": "unavailable",
@@ -28153,10 +28776,10 @@
     "PyAutoLabs/HowToFit": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/HowToGalaxy": {
       "events": {
@@ -28271,10 +28894,10 @@
           "revision": "2026-12-08T16:56:37Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/HowToLens": {
       "events": {
@@ -28470,13 +29093,43 @@
           "revision": "2026-12-14T16:45:42Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoArray": {
       "events": {
+        "PyAutoLabs/PyAutoArray#760:opened": {
+          "id": "PyAutoLabs/PyAutoArray#760:opened",
+          "task": "PyAutoLabs/PyAutoArray#760",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2026-12-21T16:34:52Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "refactor: store SparseLinAlgImagingNumba index arrays as int32",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/760"
+        },
+        "PyAutoLabs/PyAutoArray#759:comment-7917830499": {
+          "id": "PyAutoLabs/PyAutoArray#759:comment-7917830499",
+          "task": "PyAutoLabs/PyAutoArray#759",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2026-12-21T15:48:53Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "research: adaptive mesh central-pixel reconstruction spikes (degenerate-pair premise does not reproduce)",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/759#issuecomment-7917830499"
+        },
+        "PyAutoLabs/PyAutoArray#759:opened": {
+          "id": "PyAutoLabs/PyAutoArray#759:opened",
+          "task": "PyAutoLabs/PyAutoArray#759",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2026-12-21T15:48:37Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "research: adaptive mesh central-pixel reconstruction spikes (degenerate-pair premise does not reproduce)",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/759"
+        },
         "PyAutoLabs/PyAutoArray#758:merged": {
           "id": "PyAutoLabs/PyAutoArray#758:merged",
           "task": "PyAutoLabs/PyAutoArray#758",
@@ -30612,15 +31265,89 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T11:45:46Z"
+        },
+        "759": {
+          "title": "research: adaptive mesh central-pixel reconstruction spikes (degenerate-pair premise does not reproduce)",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T15:48:54Z"
+        },
+        "760": {
+          "title": "refactor: store SparseLinAlgImagingNumba index arrays as int32",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:34:52Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoBrain": {
       "events": {
+        "PyAutoLabs/PyAutoBrain#884:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#884:opened",
+          "task": "PyAutoLabs/PyAutoBrain#884",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T16:11:18Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "clone: classify AI_OPTIONS.md as shared generic",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/884"
+        },
+        "PyAutoLabs/PyAutoBrain#882:comment-7909271274": {
+          "id": "PyAutoLabs/PyAutoBrain#882:comment-7909271274",
+          "task": "PyAutoLabs/PyAutoBrain#882",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T10:35:28Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "feat(batch): compose an Adaptation-only shift brief",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/882#issuecomment-7909271274"
+        },
+        "PyAutoLabs/PyAutoBrain#882:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#882:closed",
+          "task": "PyAutoLabs/PyAutoBrain#882",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T10:35:13Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat(batch): compose an Adaptation-only shift brief",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/882"
+        },
+        "PyAutoLabs/PyAutoBrain#883:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#883:merged",
+          "task": "PyAutoLabs/PyAutoBrain#883",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T10:35:11Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat(batch): compose an Adaptation-only shift brief",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/883"
+        },
+        "PyAutoLabs/PyAutoBrain#883:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#883:opened",
+          "task": "PyAutoLabs/PyAutoBrain#883",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T10:24:57Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat(batch): compose an Adaptation-only shift brief",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/883"
+        },
+        "PyAutoLabs/PyAutoBrain#882:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#882:opened",
+          "task": "PyAutoLabs/PyAutoBrain#882",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T10:05:35Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat(batch): compose an Adaptation-only shift brief",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/882"
+        },
         "PyAutoLabs/PyAutoBrain#880:comment-7894986484": {
           "id": "PyAutoLabs/PyAutoBrain#880:comment-7894986484",
           "task": "PyAutoLabs/PyAutoBrain#880",
@@ -36940,20 +37667,41 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T21:34:15Z"
+        },
+        "883": {
+          "title": "feat(batch): compose an Adaptation-only shift brief",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T10:35:14Z"
+        },
+        "882": {
+          "title": "feat(batch): compose an Adaptation-only shift brief",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T10:35:28Z"
+        },
+        "884": {
+          "title": "clone: classify AI_OPTIONS.md as shared generic",
+          "is_pr": true,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T16:11:23Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoBroca": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoCTI": {
       "events": {
@@ -37078,10 +37826,10 @@
           "revision": "2026-12-14T09:07:17Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     },
     "PyAutoLabs/PyAutoCortex": {
       "events": {
@@ -37651,10 +38399,10 @@
           "revision": "2026-12-12T17:04:52Z"
         }
       },
-      "checked": "2026-12-21T07:12:09Z",
+      "checked": "2026-12-21T16:54:45Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T07:12:09Z"
+      "cursor": "2026-12-21T16:54:45Z"
     }
   },
   "next": 10,
