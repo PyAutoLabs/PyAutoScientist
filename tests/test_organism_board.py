@@ -207,8 +207,8 @@ def test_physiology_sits_below_the_organs_and_changes_nothing_else():
     assert f'href="{HOME_PAGE["url"]}"' in card and "Not checked yet" in card
     for fmt in ("md", "md-brief", "badge"):
         assert ob.render(snap, fmt) == ob.render(plain, fmt)
-    assert page.count('data-organ="') == len(plain["boards"])
     without = ob.render(plain, "html")
+    assert page.count('data-organ="') == without.count('data-organ="')  # not an organ
     assert 'id="physiology"' not in without and "refreshProcess" not in without
 
 
