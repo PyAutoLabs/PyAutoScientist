@@ -148,6 +148,22 @@ def boards(owner: str) -> list[dict]:
             for key, url in links.items()]
 
 
+def physiology(owner: str) -> list[dict]:
+    """The published process pages, at the address Brain declares in
+    `config/policy.yaml` (`board: homeostasis_page:`); [] when it declares
+    none. Processes work across organs: they are never in `boards`."""
+    try:
+        import yaml
+        policy = Path(theme().__file__).resolve().parents[1] / "config" / "policy.yaml"
+        page = yaml.safe_load(policy.read_text(encoding="utf-8"))["board"]["homeostasis_page"]
+    except (ImportError, OSError, KeyError, TypeError, yaml.YAMLError):
+        return []
+    if not re.fullmatch(r"[\w.-]+/[\w-]+/", str(page)):
+        return []
+    return [{"key": "homeostasis", "name": "Homeostasis",
+             "url": f"https://{owner.lower()}.github.io/{page}"}]
+
+
 def _owner() -> str:
     out = subprocess.run(["git", "-C", str(HOME), "remote", "get-url", "origin"],
                          capture_output=True, text=True).stdout.strip()
@@ -191,6 +207,8 @@ def collect(owner: str | None = None, instance: dict | None = None) -> dict:
                 "owner": owner, "boards": collected}
     if instance is not None:
         snapshot["instance"] = {k: v for k, v in instance.items() if k != "boards"}
+    else:
+        snapshot["physiology"] = physiology(owner)
     return snapshot
 
 
@@ -292,6 +310,11 @@ _EXTRA_CSS = """
 .organ-catalogue textarea,.organ-content textarea{width:100%;box-sizing:border-box;min-height:7rem;font:inherit}
 .organ-catalogue{margin-block:1rem}
 .organ-catalogue details>summary{color:var(--muted,#666)}
+.process-card{padding:1rem}
+.process-card h3{display:flex;gap:.65rem;align-items:center;margin:0 0 .7rem;font-size:1rem}
+.process-card .organ-status{margin-left:auto}
+.process-card.organ-card{grid-column:1/-1}
+.process-card .organ-content{padding:0}
 .organ-grid :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 @media(max-width:64rem){.organ-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:40rem){.organ-grid{grid-template-columns:1fr}.organ-content .summary-row{grid-template-columns:1fr;gap:.15rem}}
@@ -331,6 +354,20 @@ def _render_html(snapshot: dict) -> str:
 <summary><span class="organ-icon" aria-hidden="true">{t.mark(key)}</span><span>{organ_name}</span><span class="organ-status">{lifecycle}</span></summary>
 <div class="organ-content"><dl><div class="summary-row"><dt>Published status</dt><dd>{head}</dd></div></dl>
 <div class="organ-foot"><span data-freshness>{_html.escape(note)}</span><a href="{url}">Open {organ_name} →</a></div></div></details>""")
+    physiology_html = physiology_script = ""
+    if snapshot.get("physiology"):
+        cards = "".join(
+            f'<article class="organ-card process-card" id="process-{_html.escape(p["key"])}">'
+            f'<h3><span class="organ-icon" aria-hidden="true">{t.mark("brain")}</span>'
+            f'<span>{_html.escape(p["name"])}</span><span class="organ-status"></span></h3>'
+            '<div class="organ-content"><dl><div class="summary-row"><dt>Last shift</dt>'
+            "<dd>See the Homeostasis page</dd></div></dl>"
+            '<div class="organ-foot"><span data-freshness>Not checked yet</span>'
+            f'<a href="{_html.escape(p["url"], quote=True)}">Open {_html.escape(p["name"])} →</a>'
+            "</div></div></article>" for p in snapshot["physiology"])
+        physiology_html = ('<h2 id="physiology">Physiology</h2>\n'
+                           f'<div class="organ-grid" aria-label="Process summaries">{cards}</div>')
+        physiology_script = (HOME / "scripts" / "physiology.js").read_text(encoding="utf-8")
     activity_html = activity_css = activity_script = ""
     if instance is None:
         from activity_feed import render_html as render_activity, CSS as ACTIVITY_CSS
@@ -370,13 +407,14 @@ def _render_html(snapshot: dict) -> str:
 <h2 id="dashboards-heading">Dashboards</h2>
 {'<p>No organs connected. Add a connection when your project needs it.</p>' if instance is not None and not snapshot.get("boards") else ''}
 <div id="dashboards" class="organ-grid" aria-label="Organ summaries">{''.join(rows)}</div>
+{physiology_html}
 {catalogue}
 <noscript><p>Publication snapshot. Open an organ for its latest evidence.</p></noscript>
 {footer}
 {'</main>' if instance is not None else ""}{views}{'</div>' if instance is not None else ""}
 {'<noscript><style>body.instance-cockpit{height:auto;overflow:auto}.instance-stage{display:block;overflow:visible}.instance-stage>.instance-view[hidden]{display:block!important}.embedded-board>p{display:block}.embedded-board iframe{display:none}</style></noscript>' if instance is not None else ""}
 <script type="application/json" id="scientist-snapshot">{data}</script>
-<script>{t.JS}</script><script>{script}</script><script>{navigation_script}</script><script>{activity_script}</script></body></html>"""
+<script>{t.JS}</script><script>{script}{physiology_script}</script><script>{navigation_script}</script><script>{activity_script}</script></body></html>"""
 
 
 def badge_endpoint(snapshot: dict) -> dict:
