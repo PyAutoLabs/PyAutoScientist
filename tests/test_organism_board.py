@@ -193,3 +193,44 @@ def test_organ_footer_is_below_cards_and_uses_instance_host():
     assert 'data-organ="organism"' not in footer.group(1)
     assert 'https://someorg.github.io/PyAutoBrain/' in footer.group(1)
     assert 'pyautolabs.github.io' not in footer.group(1)
+
+
+HOME_PAGE = {"key": "homeostasis", "name": "Homeostasis",
+             "url": "https://someorg.github.io/PyAutoBrain/homeostasis/"}
+
+
+def test_physiology_sits_below_the_organs_and_changes_nothing_else():
+    plain, snap = _snap(), dict(_snap(), physiology=[HOME_PAGE])
+    page = ob.render(snap, "html")
+    assert page.index('id="dashboards"') < page.index('id="physiology"') < page.index('id="scientist-snapshot"')
+    card = page[page.index('id="process-homeostasis"'):page.index("</article>")]
+    assert f'href="{HOME_PAGE["url"]}"' in card and "Not checked yet" in card
+    for fmt in ("md", "md-brief", "badge"):
+        assert ob.render(snap, fmt) == ob.render(plain, fmt)
+    without = ob.render(plain, "html")
+    assert page.count('data-organ="') == without.count('data-organ="')  # not an organ
+    assert 'id="physiology"' not in without and "refreshProcess" not in without
+
+
+def test_physiology_address_is_the_one_brain_declares(tmp_path, monkeypatch):
+    from types import SimpleNamespace
+    policy = tmp_path / "config" / "policy.yaml"
+    policy.parent.mkdir()
+    monkeypatch.setattr(ob, "theme", lambda: SimpleNamespace(
+        __file__=str(tmp_path / "board" / "_theme.py")))
+    assert ob.physiology("SomeOrg") == []  # no policy to read
+    policy.write_text("board:\n  heart_board: PyAutoHeart\n")
+    assert ob.physiology("SomeOrg") == []  # a Brain without the page
+    for broken in (b"\xff\xfe", b"when: 2026-13-45\n", b"a: [", b""):
+        policy.write_bytes(broken)
+        assert ob.physiology("SomeOrg") == []
+    policy.write_text("board:\n  homeostasis_page: https://evil.test/\n")
+    assert ob.physiology("SomeOrg") == []
+    policy.write_text("board:\n  homeostasis_page: PyAutoBrain/homeostasis/\n")
+    assert ob.physiology("SomeOrg") == [HOME_PAGE]
+
+
+def test_an_instance_profile_never_gains_the_row(monkeypatch):
+    monkeypatch.setattr(ob, "physiology", lambda owner: [HOME_PAGE])
+    instance = {"name": "Mine", "source_url": "https://github.com/x/y", "boards": []}
+    assert "physiology" not in ob.collect(instance=instance)

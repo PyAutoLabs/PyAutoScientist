@@ -43,4 +43,4 @@ jobs:
       - run: python scripts/organism_board.py --repos PyAutoMind/repos.yaml --check-projects
       - run: python scripts/organism_board.py --instance examples/starter/instance.json --repos examples/starter/repos.yaml --check-instance
       - run: python -m pytest tests -q
-      - run: node --test tests/overview.cjs
+      - run: node --test tests/overview.cjs tests/physiology.cjs
