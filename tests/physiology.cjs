@@ -31,3 +31,11 @@ test('an old or undated page is marked', () => {
  assert.equal(ctx.processNote(feed({generated:'2027-01-01T00:00:00Z'}), now).old, true);
  assert.equal(ctx.processNote(feed({generated:null}), now).old, true);
 });
+test('the badge puts trust first, then what needs you, then progress', () => {
+ const rows = [{label:'Now'}];
+ assert.equal(ctx.processBadge(feed(), rows, true), 'Not verified');
+ assert.equal(ctx.processBadge(feed(), rows, false), 'Needs attention');
+ assert.equal(ctx.processBadge(feed({decisions:0,unchecked:3}), rows, false), 'Review');
+ assert.equal(ctx.processBadge(feed({decisions:0}), rows, false), 'In progress');
+ assert.equal(ctx.processBadge(feed({decisions:0}), [], false), '');
+});

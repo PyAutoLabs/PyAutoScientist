@@ -156,7 +156,7 @@ def physiology(owner: str) -> list[dict]:
         import yaml
         policy = Path(theme().__file__).resolve().parents[1] / "config" / "policy.yaml"
         page = yaml.safe_load(policy.read_text(encoding="utf-8"))["board"]["homeostasis_page"]
-    except (ImportError, OSError, KeyError, TypeError, yaml.YAMLError):
+    except (ImportError, OSError, KeyError, TypeError, ValueError, yaml.YAMLError):
         return []
     if not re.fullmatch(r"[\w.-]+/[\w-]+/", str(page)):
         return []

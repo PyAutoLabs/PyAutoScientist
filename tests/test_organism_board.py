@@ -221,6 +221,9 @@ def test_physiology_address_is_the_one_brain_declares(tmp_path, monkeypatch):
     assert ob.physiology("SomeOrg") == []  # no policy to read
     policy.write_text("board:\n  heart_board: PyAutoHeart\n")
     assert ob.physiology("SomeOrg") == []  # a Brain without the page
+    for broken in (b"\xff\xfe", b"when: 2026-13-45\n", b"a: [", b""):
+        policy.write_bytes(broken)
+        assert ob.physiology("SomeOrg") == []
     policy.write_text("board:\n  homeostasis_page: https://evil.test/\n")
     assert ob.physiology("SomeOrg") == []
     policy.write_text("board:\n  homeostasis_page: PyAutoBrain/homeostasis/\n")
