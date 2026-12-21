@@ -80,18 +80,18 @@
           "revision": "2026-11-30T08:44:18Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoEars": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoEyes": {
       "events": {
@@ -179,7 +179,7 @@
           "revision": "2026-11-25T13:06:25Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T20:07:37Z"
@@ -3767,10 +3767,10 @@
           "revision": "2026-12-21T19:15:25Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoGalaxy": {
       "events": {
@@ -9223,10 +9223,10 @@
           "revision": "2026-12-21T19:16:34Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoGut": {
       "events": {
@@ -9260,13 +9260,53 @@
           "revision": "2026-12-10T21:05:04Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoHands": {
       "events": {
+        "PyAutoLabs/PyAutoHands#358:closed": {
+          "id": "PyAutoLabs/PyAutoHands#358:closed",
+          "task": "PyAutoLabs/PyAutoHands#358",
+          "repo": "PyAutoLabs/PyAutoHands",
+          "time": "2026-12-21T23:09:15Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "release: add PyAutoReduce to the release train (first pyautoreduce release)",
+          "url": "https://github.com/PyAutoLabs/PyAutoHands/issues/358"
+        },
+        "PyAutoLabs/PyAutoHands#359:merged": {
+          "id": "PyAutoLabs/PyAutoHands#359:merged",
+          "task": "PyAutoLabs/PyAutoHands#359",
+          "repo": "PyAutoLabs/PyAutoHands",
+          "time": "2026-12-21T23:09:14Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "release: add PyAutoReduce to the release train",
+          "url": "https://github.com/PyAutoLabs/PyAutoHands/pull/359"
+        },
+        "PyAutoLabs/PyAutoHands#359:opened": {
+          "id": "PyAutoLabs/PyAutoHands#359:opened",
+          "task": "PyAutoLabs/PyAutoHands#359",
+          "repo": "PyAutoLabs/PyAutoHands",
+          "time": "2026-12-21T22:35:09Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "release: add PyAutoReduce to the release train",
+          "url": "https://github.com/PyAutoLabs/PyAutoHands/pull/359"
+        },
+        "PyAutoLabs/PyAutoHands#358:opened": {
+          "id": "PyAutoLabs/PyAutoHands#358:opened",
+          "task": "PyAutoLabs/PyAutoHands#358",
+          "repo": "PyAutoLabs/PyAutoHands",
+          "time": "2026-12-21T22:19:29Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "release: add PyAutoReduce to the release train (first pyautoreduce release)",
+          "url": "https://github.com/PyAutoLabs/PyAutoHands/issues/358"
+        },
         "PyAutoLabs/PyAutoHands#357:merged": {
           "id": "PyAutoLabs/PyAutoHands#357:merged",
           "task": "PyAutoLabs/PyAutoHands#357",
@@ -9746,15 +9786,49 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T11:44:17Z"
+        },
+        "358": {
+          "title": "release: add PyAutoReduce to the release train (first pyautoreduce release)",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T23:09:15Z"
+        },
+        "359": {
+          "title": "release: add PyAutoReduce to the release train",
+          "is_pr": true,
+          "issue": 358,
+          "state": "closed",
+          "revision": "2026-12-21T23:09:16Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoHeart": {
       "events": {
+        "PyAutoLabs/PyAutoHeart#411:merged": {
+          "id": "PyAutoLabs/PyAutoHeart#411:merged",
+          "task": "PyAutoLabs/PyAutoHeart#411",
+          "repo": "PyAutoLabs/PyAutoHeart",
+          "time": "2026-12-21T23:09:23Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "release: poll PyAutoReduce and gate releases on it",
+          "url": "https://github.com/PyAutoLabs/PyAutoHeart/pull/411"
+        },
+        "PyAutoLabs/PyAutoHeart#411:opened": {
+          "id": "PyAutoLabs/PyAutoHeart#411:opened",
+          "task": "PyAutoLabs/PyAutoHeart#411",
+          "repo": "PyAutoLabs/PyAutoHeart",
+          "time": "2026-12-21T22:35:18Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "release: poll PyAutoReduce and gate releases on it",
+          "url": "https://github.com/PyAutoLabs/PyAutoHeart/pull/411"
+        },
         "PyAutoLabs/PyAutoHeart#409:comment-7923780520": {
           "id": "PyAutoLabs/PyAutoHeart#409:comment-7923780520",
           "task": "PyAutoLabs/PyAutoHeart#409",
@@ -11433,12 +11507,19 @@
           "issue": 409,
           "state": "closed",
           "revision": "2026-12-21T19:15:33Z"
+        },
+        "411": {
+          "title": "release: poll PyAutoReduce and gate releases on it",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T23:09:26Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoInsight": {
       "events": {
@@ -11779,13 +11860,63 @@
           "revision": "2026-12-21T09:45:37Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoLens": {
       "events": {
+        "PyAutoLabs/PyAutoLens#953:comment-7928947684": {
+          "id": "PyAutoLabs/PyAutoLens#953:comment-7928947684",
+          "task": "PyAutoLabs/PyAutoLens#953",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2026-12-21T22:36:18Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "fix: unguarded coolest import fails the Colab gate and blocks the release",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/issues/953#issuecomment-7928947684"
+        },
+        "PyAutoLabs/PyAutoLens#953:closed": {
+          "id": "PyAutoLabs/PyAutoLens#953:closed",
+          "task": "PyAutoLabs/PyAutoLens#953",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2026-12-21T22:36:06Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "fix: unguarded coolest import fails the Colab gate and blocks the release",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/issues/953"
+        },
+        "PyAutoLabs/PyAutoLens#954:merged": {
+          "id": "PyAutoLabs/PyAutoLens#954:merged",
+          "task": "PyAutoLabs/PyAutoLens#954",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2026-12-21T22:36:05Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: guard the coolest FitsFile import so the Colab gate passes",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/954"
+        },
+        "PyAutoLabs/PyAutoLens#954:opened": {
+          "id": "PyAutoLabs/PyAutoLens#954:opened",
+          "task": "PyAutoLabs/PyAutoLens#954",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2026-12-21T22:22:41Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: guard the coolest FitsFile import so the Colab gate passes",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/954"
+        },
+        "PyAutoLabs/PyAutoLens#953:opened": {
+          "id": "PyAutoLabs/PyAutoLens#953:opened",
+          "task": "PyAutoLabs/PyAutoLens#953",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2026-12-21T22:12:59Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "fix: unguarded coolest import fails the Colab gate and blocks the release",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/issues/953"
+        },
         "PyAutoLabs/PyAutoLens#950:comment-7923778616": {
           "id": "PyAutoLabs/PyAutoLens#950:comment-7923778616",
           "task": "PyAutoLabs/PyAutoLens#950",
@@ -14614,12 +14745,26 @@
           "issue": 950,
           "state": "closed",
           "revision": "2026-12-21T19:14:04Z"
+        },
+        "954": {
+          "title": "fix: guard the coolest FitsFile import so the Colab gate passes",
+          "is_pr": true,
+          "issue": 953,
+          "state": "closed",
+          "revision": "2026-12-21T22:36:07Z"
+        },
+        "953": {
+          "title": "fix: unguarded coolest import fails the Colab gate and blocks the release",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T22:36:18Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoMemory": {
       "events": {
@@ -14744,13 +14889,53 @@
           "revision": "2026-12-10T21:13:53Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoMind": {
       "events": {
+        "PyAutoLabs/PyAutoMind#653:merged": {
+          "id": "PyAutoLabs/PyAutoMind#653:merged",
+          "task": "PyAutoLabs/PyAutoMind#653",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-21T22:43:03Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "release: allow and publish-track PyAutoReduce",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/653"
+        },
+        "PyAutoLabs/PyAutoMind#653:opened": {
+          "id": "PyAutoLabs/PyAutoMind#653:opened",
+          "task": "PyAutoLabs/PyAutoMind#653",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-21T22:35:05Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "release: allow and publish-track PyAutoReduce",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/653"
+        },
+        "PyAutoLabs/PyAutoMind#652:merged": {
+          "id": "PyAutoLabs/PyAutoMind#652:merged",
+          "task": "PyAutoLabs/PyAutoMind#652",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-21T21:49:12Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "repos: register autoreduce_assistant",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/652"
+        },
+        "PyAutoLabs/PyAutoMind#652:opened": {
+          "id": "PyAutoLabs/PyAutoMind#652:opened",
+          "task": "PyAutoLabs/PyAutoMind#652",
+          "repo": "PyAutoLabs/PyAutoMind",
+          "time": "2026-12-21T21:25:38Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "repos: register autoreduce_assistant",
+          "url": "https://github.com/PyAutoLabs/PyAutoMind/pull/652"
+        },
         "PyAutoLabs/PyAutoMind#651:opened": {
           "id": "PyAutoLabs/PyAutoMind#651:opened",
           "task": "PyAutoLabs/PyAutoMind#651",
@@ -16268,12 +16453,26 @@
           "issue": null,
           "state": "open",
           "revision": "2026-12-21T17:46:59Z"
+        },
+        "652": {
+          "title": "repos: register autoreduce_assistant",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:49:14Z"
+        },
+        "653": {
+          "title": "release: allow and publish-track PyAutoReduce",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T22:43:06Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoNerves": {
       "events": {
@@ -16499,10 +16698,10 @@
           "revision": "2026-12-14T16:02:25Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoPulse": {
       "events": {
@@ -16984,13 +17183,83 @@
           "revision": "2026-12-20T21:33:47Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoReduce": {
       "events": {
+        "PyAutoLabs/PyAutoReduce#158:merged": {
+          "id": "PyAutoLabs/PyAutoReduce#158:merged",
+          "task": "PyAutoLabs/PyAutoReduce#158",
+          "repo": "PyAutoLabs/PyAutoReduce",
+          "time": "2026-12-21T22:43:07Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "build: take the release version from VERSION, like the other libraries",
+          "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/158"
+        },
+        "PyAutoLabs/PyAutoReduce#158:opened": {
+          "id": "PyAutoLabs/PyAutoReduce#158:opened",
+          "task": "PyAutoLabs/PyAutoReduce#158",
+          "repo": "PyAutoLabs/PyAutoReduce",
+          "time": "2026-12-21T22:34:59Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "build: take the release version from VERSION, like the other libraries",
+          "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/158"
+        },
+        "PyAutoLabs/PyAutoReduce#156:comment-7927757872": {
+          "id": "PyAutoLabs/PyAutoReduce#156:comment-7927757872",
+          "task": "PyAutoLabs/PyAutoReduce#156",
+          "repo": "PyAutoLabs/PyAutoReduce",
+          "time": "2026-12-21T21:50:04Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "docs: correct stale and contradictory reduction docs; maturity status in the frame report",
+          "url": "https://github.com/PyAutoLabs/PyAutoReduce/issues/156#issuecomment-7927757872"
+        },
+        "PyAutoLabs/PyAutoReduce#156:closed": {
+          "id": "PyAutoLabs/PyAutoReduce#156:closed",
+          "task": "PyAutoLabs/PyAutoReduce#156",
+          "repo": "PyAutoLabs/PyAutoReduce",
+          "time": "2026-12-21T21:48:30Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "docs: correct stale and contradictory reduction docs; maturity status in the frame report",
+          "url": "https://github.com/PyAutoLabs/PyAutoReduce/issues/156"
+        },
+        "PyAutoLabs/PyAutoReduce#157:merged": {
+          "id": "PyAutoLabs/PyAutoReduce#157:merged",
+          "task": "PyAutoLabs/PyAutoReduce#157",
+          "repo": "PyAutoLabs/PyAutoReduce",
+          "time": "2026-12-21T21:48:29Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "docs: correct stale reduction docs; exposures maturity in the frame report",
+          "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/157"
+        },
+        "PyAutoLabs/PyAutoReduce#157:opened": {
+          "id": "PyAutoLabs/PyAutoReduce#157:opened",
+          "task": "PyAutoLabs/PyAutoReduce#157",
+          "repo": "PyAutoLabs/PyAutoReduce",
+          "time": "2026-12-21T21:44:55Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "docs: correct stale reduction docs; exposures maturity in the frame report",
+          "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/157"
+        },
+        "PyAutoLabs/PyAutoReduce#156:opened": {
+          "id": "PyAutoLabs/PyAutoReduce#156:opened",
+          "task": "PyAutoLabs/PyAutoReduce#156",
+          "repo": "PyAutoLabs/PyAutoReduce",
+          "time": "2026-12-21T21:31:53Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "docs: correct stale and contradictory reduction docs; maturity status in the frame report",
+          "url": "https://github.com/PyAutoLabs/PyAutoReduce/issues/156"
+        },
         "PyAutoLabs/PyAutoReduce#155:merged": {
           "id": "PyAutoLabs/PyAutoReduce#155:merged",
           "task": "PyAutoLabs/PyAutoReduce#155",
@@ -19479,12 +19748,33 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-20T10:13:33Z"
+        },
+        "157": {
+          "title": "docs: correct stale reduction docs; exposures maturity in the frame report",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:48:31Z"
+        },
+        "156": {
+          "title": "docs: correct stale and contradictory reduction docs; maturity status in the frame report",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:50:04Z"
+        },
+        "158": {
+          "title": "build: take the release version from VERSION, like the other libraries",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T22:43:10Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoScientist": {
       "events": {
@@ -19555,10 +19845,10 @@
           "revision": "2026-12-21T21:15:29Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autocti_assistant": {
       "events": {
@@ -19656,18 +19946,18 @@
           "revision": "2026-12-08T17:42:23Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autocti_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autocti_workspace": {
       "events": {
@@ -19839,10 +20129,10 @@
           "revision": "2026-12-03T12:14:18Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autocti_workspace_test": {
       "events": {
@@ -19903,10 +20193,10 @@
           "revision": "2026-12-02T09:39:36Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autofit_assistant": {
       "events": {
@@ -19967,10 +20257,10 @@
           "revision": "2026-11-25T17:29:23Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autofit_inference": {
       "events": {
@@ -20122,10 +20412,10 @@
           "revision": "2026-12-21T12:47:56Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autofit_profiling": {
       "events": {
@@ -20928,18 +21218,18 @@
           "revision": "2026-12-21T19:29:56Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autofit_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autofit_workspace": {
       "events": {
@@ -21047,18 +21337,18 @@
           "revision": "2026-12-10T19:01:42Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autofit_workspace_developer": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autofit_workspace_test": {
       "events": {
@@ -21510,10 +21800,10 @@
           "revision": "2026-12-21T19:22:34Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autogalaxy_assistant": {
       "events": {
@@ -21601,10 +21891,10 @@
           "revision": "2026-12-08T17:42:19Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autogalaxy_visualization": {
       "events": {
@@ -21638,10 +21928,10 @@
           "revision": "2026-12-14T20:49:13Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autogalaxy_workspace": {
       "events": {
@@ -21975,10 +22265,10 @@
           "revision": "2026-12-17T20:44:24Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autogalaxy_workspace_test": {
       "events": {
@@ -22221,10 +22511,10 @@
           "revision": "2026-12-11T20:53:13Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autolens_assistant": {
       "events": {
@@ -23120,10 +23410,10 @@
           "revision": "2026-12-21T19:17:07Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autolens_inference": {
       "events": {
@@ -23585,10 +23875,10 @@
           "revision": "2026-12-20T18:56:21Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autolens_profiling": {
       "events": {
@@ -23794,7 +24084,7 @@
           "revision": "2026-11-25T16:25:06Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "partial",
       "reason": "repository allowance reached; comment task metadata not yet collected",
       "cursor": "2026-11-25T10:29:36Z"
@@ -23949,10 +24239,10 @@
           "revision": "2026-12-14T20:50:36Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autolens_workspace": {
       "events": {
@@ -26669,10 +26959,10 @@
           "revision": "2026-12-21T20:08:23Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autolens_workspace_developer": {
       "events": {
@@ -26807,10 +27097,10 @@
           "revision": "2026-12-21T20:08:24Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/autolens_workspace_test": {
       "events": {
@@ -27794,13 +28084,39 @@
           "revision": "2026-12-21T14:47:15Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
+    },
+    "PyAutoLabs/autoreduce_assistant": {
+      "status": "unavailable",
+      "reason": "public source unavailable",
+      "events": {},
+      "tasks": {}
     },
     "PyAutoLabs/autoreduce_workspace": {
       "events": {
+        "PyAutoLabs/autoreduce_workspace#38:merged": {
+          "id": "PyAutoLabs/autoreduce_workspace#38:merged",
+          "task": "PyAutoLabs/autoreduce_workspace#38",
+          "repo": "PyAutoLabs/autoreduce_workspace",
+          "time": "2026-12-21T21:48:32Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "docs: correct the noise, frame and install guidance",
+          "url": "https://github.com/PyAutoLabs/autoreduce_workspace/pull/38"
+        },
+        "PyAutoLabs/autoreduce_workspace#38:opened": {
+          "id": "PyAutoLabs/autoreduce_workspace#38:opened",
+          "task": "PyAutoLabs/autoreduce_workspace#38",
+          "repo": "PyAutoLabs/autoreduce_workspace",
+          "time": "2026-12-21T21:44:57Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "docs: correct the noise, frame and install guidance",
+          "url": "https://github.com/PyAutoLabs/autoreduce_workspace/pull/38"
+        },
         "PyAutoLabs/autoreduce_workspace#37:merged": {
           "id": "PyAutoLabs/autoreduce_workspace#37:merged",
           "task": "PyAutoLabs/autoreduce_workspace#37",
@@ -28628,12 +28944,19 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-17T22:16:04Z"
+        },
+        "38": {
+          "title": "docs: correct the noise, frame and install guidance",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:48:35Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/euclid_strong_lens_modeling_pipeline": {
       "events": {
@@ -29381,10 +29704,10 @@
           "revision": "2026-12-21T19:16:11Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/pyauto_results_site": {
       "status": "unavailable",
@@ -29424,10 +29747,10 @@
           "revision": "2026-12-21T21:15:01Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "Jammy2211/euclid_assistant": {
       "status": "unavailable",
@@ -29444,10 +29767,10 @@
     "PyAutoLabs/HowToFit": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/HowToGalaxy": {
       "events": {
@@ -29562,10 +29885,10 @@
           "revision": "2026-12-08T16:56:37Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/HowToLens": {
       "events": {
@@ -29761,10 +30084,10 @@
           "revision": "2026-12-14T16:45:42Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoArray": {
       "events": {
@@ -32090,13 +32413,323 @@
           "revision": "2026-12-21T19:22:30Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoBrain": {
       "events": {
+        "PyAutoLabs/PyAutoBrain#909:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#909:opened",
+          "task": "PyAutoLabs/PyAutoBrain#909",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T23:26:46Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: reconcile finished maintenance and surface starvation",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/909"
+        },
+        "PyAutoLabs/PyAutoBrain#908:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#908:opened",
+          "task": "PyAutoLabs/PyAutoBrain#908",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T23:26:45Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: one maintenance task per cause",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/908"
+        },
+        "PyAutoLabs/PyAutoBrain#906:comment-7930159632": {
+          "id": "PyAutoLabs/PyAutoBrain#906:comment-7930159632",
+          "task": "PyAutoLabs/PyAutoBrain#906",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T23:23:56Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: graphs and trends on the Homeostasis page",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/906#issuecomment-7930159632"
+        },
+        "PyAutoLabs/PyAutoBrain#906:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#906:closed",
+          "task": "PyAutoLabs/PyAutoBrain#906",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T23:21:25Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: graphs and trends on the Homeostasis page",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/906"
+        },
+        "PyAutoLabs/PyAutoBrain#907:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#907:merged",
+          "task": "PyAutoLabs/PyAutoBrain#907",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T23:21:24Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: graphs and trends on the Homeostasis page",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/907"
+        },
+        "PyAutoLabs/PyAutoBrain#907:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#907:opened",
+          "task": "PyAutoLabs/PyAutoBrain#907",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T23:15:33Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: graphs and trends on the Homeostasis page",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/907"
+        },
+        "PyAutoLabs/PyAutoBrain#904:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#904:merged",
+          "task": "PyAutoLabs/PyAutoBrain#904",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T23:09:18Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "release: PyAutoReduce joins validation and the nightly activity gate",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/904"
+        },
+        "PyAutoLabs/PyAutoBrain#906:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#906:opened",
+          "task": "PyAutoLabs/PyAutoBrain#906",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:55:56Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: graphs and trends on the Homeostasis page",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/906"
+        },
+        "PyAutoLabs/PyAutoBrain#903:comment-7929300906": {
+          "id": "PyAutoLabs/PyAutoBrain#903:comment-7929300906",
+          "task": "PyAutoLabs/PyAutoBrain#903",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:50:20Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: check maintenance fixes against evidence from after they merged",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/903#issuecomment-7929300906"
+        },
+        "PyAutoLabs/PyAutoBrain#903:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#903:closed",
+          "task": "PyAutoLabs/PyAutoBrain#903",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:47:38Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: check maintenance fixes against evidence from after they merged",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/903"
+        },
+        "PyAutoLabs/PyAutoBrain#905:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#905:merged",
+          "task": "PyAutoLabs/PyAutoBrain#905",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:47:37Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: check maintenance fixes against evidence from after they merged",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/905"
+        },
+        "PyAutoLabs/PyAutoBrain#905:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#905:opened",
+          "task": "PyAutoLabs/PyAutoBrain#905",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:41:37Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: check maintenance fixes against evidence from after they merged",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/905"
+        },
+        "PyAutoLabs/PyAutoBrain#904:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#904:opened",
+          "task": "PyAutoLabs/PyAutoBrain#904",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:35:14Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "release: PyAutoReduce joins validation and the nightly activity gate",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/904"
+        },
+        "PyAutoLabs/PyAutoBrain#903:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#903:opened",
+          "task": "PyAutoLabs/PyAutoBrain#903",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:12:29Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: check maintenance fixes against evidence from after they merged",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/903"
+        },
+        "PyAutoLabs/PyAutoBrain#900:comment-7928233360": {
+          "id": "PyAutoLabs/PyAutoBrain#900:comment-7928233360",
+          "task": "PyAutoLabs/PyAutoBrain#900",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:08:21Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: keep a comparable daily history of maintenance findings",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/900#issuecomment-7928233360"
+        },
+        "PyAutoLabs/PyAutoBrain#900:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#900:closed",
+          "task": "PyAutoLabs/PyAutoBrain#900",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:06:40Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: keep a comparable daily history of maintenance findings",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/900"
+        },
+        "PyAutoLabs/PyAutoBrain#902:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#902:merged",
+          "task": "PyAutoLabs/PyAutoBrain#902",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:06:39Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: keep a comparable daily history of maintenance findings",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/902"
+        },
+        "PyAutoLabs/PyAutoBrain#902:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#902:opened",
+          "task": "PyAutoLabs/PyAutoBrain#902",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T22:00:51Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: keep a comparable daily history of maintenance findings",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/902"
+        },
+        "PyAutoLabs/PyAutoBrain#895:comment-7927758236": {
+          "id": "PyAutoLabs/PyAutoBrain#895:comment-7927758236",
+          "task": "PyAutoLabs/PyAutoBrain#895",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:50:04Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "feat: autoreduce_assistant with maturity-gated skills (data-reduction phase 8)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/895#issuecomment-7927758236"
+        },
+        "PyAutoLabs/PyAutoBrain#899:comment-7927757540": {
+          "id": "PyAutoLabs/PyAutoBrain#899:comment-7927757540",
+          "task": "PyAutoLabs/PyAutoBrain#899",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:50:03Z",
+          "kind": "reported",
+          "summary": "Shipment reported — see source",
+          "title": "bug: the Brain board does not run on Python 3.10",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/899#issuecomment-7927757540"
+        },
+        "PyAutoLabs/PyAutoBrain#895:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#895:closed",
+          "task": "PyAutoLabs/PyAutoBrain#895",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:49:09Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: autoreduce_assistant with maturity-gated skills (data-reduction phase 8)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/895"
+        },
+        "PyAutoLabs/PyAutoBrain#897:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#897:merged",
+          "task": "PyAutoLabs/PyAutoBrain#897",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:49:08Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: publish a skill only once its reduction is ruled good (data-reduction phase 8)",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/897"
+        },
+        "PyAutoLabs/PyAutoBrain#899:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#899:closed",
+          "task": "PyAutoLabs/PyAutoBrain#899",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:48:37Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "bug: the Brain board does not run on Python 3.10",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/899"
+        },
+        "PyAutoLabs/PyAutoBrain#901:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#901:merged",
+          "task": "PyAutoLabs/PyAutoBrain#901",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:48:36Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: the board runs on Python 3.10, and CI checks it",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/901"
+        },
+        "PyAutoLabs/PyAutoBrain#901:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#901:opened",
+          "task": "PyAutoLabs/PyAutoBrain#901",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:37:38Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: the board runs on Python 3.10, and CI checks it",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/901"
+        },
+        "PyAutoLabs/PyAutoBrain#900:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#900:opened",
+          "task": "PyAutoLabs/PyAutoBrain#900",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:35:06Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "feat: keep a comparable daily history of maintenance findings",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/900"
+        },
+        "PyAutoLabs/PyAutoBrain#899:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#899:opened",
+          "task": "PyAutoLabs/PyAutoBrain#899",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:31:52Z",
+          "kind": "opened",
+          "summary": "Task opened",
+          "title": "bug: the Brain board does not run on Python 3.10",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/899"
+        },
+        "PyAutoLabs/PyAutoBrain#896:comment-7927199522": {
+          "id": "PyAutoLabs/PyAutoBrain#896:comment-7927199522",
+          "task": "PyAutoLabs/PyAutoBrain#896",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:29:30Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "feat: link the Homeostasis page from the Mind dashboard's Shift block",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/896#issuecomment-7927199522"
+        },
+        "PyAutoLabs/PyAutoBrain#896:closed": {
+          "id": "PyAutoLabs/PyAutoBrain#896:closed",
+          "task": "PyAutoLabs/PyAutoBrain#896",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:29:16Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "feat: link the Homeostasis page from the Mind dashboard's Shift block",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/issues/896"
+        },
+        "PyAutoLabs/PyAutoBrain#898:merged": {
+          "id": "PyAutoLabs/PyAutoBrain#898:merged",
+          "task": "PyAutoLabs/PyAutoBrain#898",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:29:15Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: link the Homeostasis page from the Mind dashboard's Shift block",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/898"
+        },
+        "PyAutoLabs/PyAutoBrain#898:opened": {
+          "id": "PyAutoLabs/PyAutoBrain#898:opened",
+          "task": "PyAutoLabs/PyAutoBrain#898",
+          "repo": "PyAutoLabs/PyAutoBrain",
+          "time": "2026-12-21T21:23:57Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "feat: link the Homeostasis page from the Mind dashboard's Shift block",
+          "url": "https://github.com/PyAutoLabs/PyAutoBrain/pull/898"
+        },
         "PyAutoLabs/PyAutoBrain#897:opened": {
           "id": "PyAutoLabs/PyAutoBrain#897:opened",
           "task": "PyAutoLabs/PyAutoBrain#897",
@@ -38882,36 +39515,120 @@
           "title": "feat: link the Homeostasis page from the Mind dashboard's Shift block",
           "is_pr": false,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-21T21:17:51Z"
+          "state": "closed",
+          "revision": "2026-12-21T21:29:30Z"
         },
         "897": {
           "title": "feat: publish a skill only once its reduction is ruled good (data-reduction phase 8)",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-21T21:20:00Z"
+          "state": "closed",
+          "revision": "2026-12-21T21:49:10Z"
         },
         "895": {
           "title": "feat: autoreduce_assistant with maturity-gated skills (data-reduction phase 8)",
           "is_pr": false,
           "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:50:05Z"
+        },
+        "898": {
+          "title": "feat: link the Homeostasis page from the Mind dashboard's Shift block",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:29:17Z"
+        },
+        "901": {
+          "title": "fix: the board runs on Python 3.10, and CI checks it",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:48:39Z"
+        },
+        "899": {
+          "title": "bug: the Brain board does not run on Python 3.10",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:50:03Z"
+        },
+        "902": {
+          "title": "feat: keep a comparable daily history of maintenance findings",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T22:06:41Z"
+        },
+        "900": {
+          "title": "feat: keep a comparable daily history of maintenance findings",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T22:08:21Z"
+        },
+        "905": {
+          "title": "feat: check maintenance fixes against evidence from after they merged",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T22:47:39Z"
+        },
+        "903": {
+          "title": "feat: check maintenance fixes against evidence from after they merged",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T22:50:21Z"
+        },
+        "904": {
+          "title": "release: PyAutoReduce joins validation and the nightly activity gate",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T23:09:20Z"
+        },
+        "907": {
+          "title": "feat: graphs and trends on the Homeostasis page",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T23:21:26Z"
+        },
+        "906": {
+          "title": "feat: graphs and trends on the Homeostasis page",
+          "is_pr": false,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T23:23:56Z"
+        },
+        "908": {
+          "title": "feat: one maintenance task per cause",
+          "is_pr": false,
+          "issue": null,
           "state": "open",
-          "revision": "2026-12-21T21:20:02Z"
+          "revision": "2026-12-21T23:26:45Z"
+        },
+        "909": {
+          "title": "feat: reconcile finished maintenance and surface starvation",
+          "is_pr": false,
+          "issue": null,
+          "state": "open",
+          "revision": "2026-12-21T23:26:46Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoBroca": {
       "events": {},
       "tasks": {},
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoCTI": {
       "events": {
@@ -39036,13 +39753,33 @@
           "revision": "2026-12-14T09:07:17Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     },
     "PyAutoLabs/PyAutoCortex": {
       "events": {
+        "PyAutoLabs/PyAutoCortex#118:merged": {
+          "id": "PyAutoLabs/PyAutoCortex#118:merged",
+          "task": "PyAutoLabs/PyAutoCortex#118",
+          "repo": "PyAutoLabs/PyAutoCortex",
+          "time": "2026-12-21T21:49:15Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "projects: the two HST reductions use autoreduce_assistant",
+          "url": "https://github.com/PyAutoLabs/PyAutoCortex/pull/118"
+        },
+        "PyAutoLabs/PyAutoCortex#118:opened": {
+          "id": "PyAutoLabs/PyAutoCortex#118:opened",
+          "task": "PyAutoLabs/PyAutoCortex#118",
+          "repo": "PyAutoLabs/PyAutoCortex",
+          "time": "2026-12-21T21:25:22Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "projects: the two HST reductions use autoreduce_assistant",
+          "url": "https://github.com/PyAutoLabs/PyAutoCortex/pull/118"
+        },
         "PyAutoLabs/PyAutoCortex#117:merged": {
           "id": "PyAutoLabs/PyAutoCortex#117:merged",
           "task": "PyAutoLabs/PyAutoCortex#117",
@@ -39661,12 +40398,19 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-21T21:02:53Z"
+        },
+        "118": {
+          "title": "projects: the two HST reductions use autoreduce_assistant",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2026-12-21T21:49:17Z"
         }
       },
-      "checked": "2026-12-21T21:22:44Z",
+      "checked": "2026-12-21T23:28:05Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2026-12-21T21:22:44Z"
+      "cursor": "2026-12-21T23:28:05Z"
     }
   },
   "next": 10,
