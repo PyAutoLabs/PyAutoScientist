@@ -14,6 +14,7 @@ starting prompt.
 | PyAutoGalaxy Assistant | [autogalaxy_assistant](https://github.com/PyAutoLabs/autogalaxy_assistant) | galaxy morphology and structure |
 | PyAutoFit Assistant | [autofit_assistant](https://github.com/PyAutoLabs/autofit_assistant) | probabilistic model fitting |
 | PyAutoCTI Assistant | [autocti_assistant](https://github.com/PyAutoLabs/autocti_assistant) | charge transfer inefficiency |
+| PyAutoReduce Assistant | [autoreduce_assistant](https://github.com/PyAutoLabs/autoreduce_assistant) | telescope data reduction |
 
 **The short version.** Claude Code and Codex are recommended and both are paid. GitHub Copilot CLI and
 OpenCode are free ways to try an assistant. A browser chat with a GitHub connector is good for reading and

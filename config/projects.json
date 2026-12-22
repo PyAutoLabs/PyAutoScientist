@@ -127,6 +127,11 @@
       "public": true,
       "repo": "autoreduce_workspace"
     },
+    "reduce-assistant": {
+      "name": "autoreduce_assistant",
+      "public": true,
+      "repo": "autoreduce_assistant"
+    },
     "cti": {
       "name": "PyAutoCTI",
       "public": true,
@@ -372,6 +377,9 @@
         ],
         "documentation": [
           "reduce-guide"
+        ],
+        "assistants": [
+          "reduce-assistant"
         ]
       }
     },
