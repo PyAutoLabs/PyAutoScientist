@@ -33,18 +33,18 @@
           "revision": "2026-12-22T10:48:00Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoEars": {
       "events": {},
       "tasks": {},
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoEyes": {
       "events": {
@@ -105,13 +105,43 @@
           "revision": "2026-12-10T21:04:39Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoFit": {
       "events": {
+        "PyAutoLabs/PyAutoFit#1923:merged": {
+          "id": "PyAutoLabs/PyAutoFit#1923:merged",
+          "task": "PyAutoLabs/PyAutoFit#1923",
+          "repo": "PyAutoLabs/PyAutoFit",
+          "time": "2027-01-01T18:28:22Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Warn when a completed fit is loaded for other data",
+          "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1923"
+        },
+        "PyAutoLabs/PyAutoFit#1923:opened": {
+          "id": "PyAutoLabs/PyAutoFit#1923:opened",
+          "task": "PyAutoLabs/PyAutoFit#1923",
+          "repo": "PyAutoLabs/PyAutoFit",
+          "time": "2027-01-01T18:05:46Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "Warn when a completed fit is loaded for other data",
+          "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1923"
+        },
+        "PyAutoLabs/PyAutoFit#1922:merged": {
+          "id": "PyAutoLabs/PyAutoFit#1922:merged",
+          "task": "PyAutoLabs/PyAutoFit#1922",
+          "repo": "PyAutoLabs/PyAutoFit",
+          "time": "2027-01-01T14:32:26Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Compute the quadrature of truncated normals once, and speed up the slow unit tests",
+          "url": "https://github.com/PyAutoLabs/PyAutoFit/pull/1922"
+        },
         "PyAutoLabs/PyAutoFit#1922:opened": {
           "id": "PyAutoLabs/PyAutoFit#1922:opened",
           "task": "PyAutoLabs/PyAutoFit#1922",
@@ -3695,17 +3725,74 @@
           "title": "Compute the quadrature of truncated normals once, and speed up the slow unit tests",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T19:00:28Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:32:28Z"
+        },
+        "1923": {
+          "title": "Warn when a completed fit is loaded for other data",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:28:24Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoGalaxy": {
       "events": {
+        "PyAutoLabs/PyAutoGalaxy#942:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#942:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#942",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2027-01-01T18:28:25Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Give every cored light profile one default radius_break, 0.025",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/942"
+        },
+        "PyAutoLabs/PyAutoGalaxy#941:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#941:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#941",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2027-01-01T18:15:35Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: extract_attribute no longer depends on which profile is first",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/941"
+        },
+        "PyAutoLabs/PyAutoGalaxy#942:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#942:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#942",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2027-01-01T18:05:48Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "Give every cored light profile one default radius_break, 0.025",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/942"
+        },
+        "PyAutoLabs/PyAutoGalaxy#941:opened": {
+          "id": "PyAutoLabs/PyAutoGalaxy#941:opened",
+          "task": "PyAutoLabs/PyAutoGalaxy#941",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2027-01-01T18:04:56Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: extract_attribute no longer depends on which profile is first",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/941"
+        },
+        "PyAutoLabs/PyAutoGalaxy#940:merged": {
+          "id": "PyAutoLabs/PyAutoGalaxy#940:merged",
+          "task": "PyAutoLabs/PyAutoGalaxy#940",
+          "repo": "PyAutoLabs/PyAutoGalaxy",
+          "time": "2027-01-01T14:32:32Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Tests: compile JAX derivatives once, not one operation at a time",
+          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/940"
+        },
         "PyAutoLabs/PyAutoGalaxy#940:opened": {
           "id": "PyAutoLabs/PyAutoGalaxy#940:opened",
           "task": "PyAutoLabs/PyAutoGalaxy#940",
@@ -6785,86 +6872,6 @@
           "summary": "Task opened",
           "title": "fix: dPIE/PIE analytical Hessian NaN at off-centre minor-axis points",
           "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/823"
-        },
-        "PyAutoLabs/PyAutoGalaxy#821:comment-7353322250": {
-          "id": "PyAutoLabs/PyAutoGalaxy#821:comment-7353322250",
-          "task": "PyAutoLabs/PyAutoGalaxy#821",
-          "repo": "PyAutoLabs/PyAutoGalaxy",
-          "time": "2026-12-02T17:27:27Z",
-          "kind": "progress",
-          "summary": "Library PR recorded",
-          "title": "fix: PowerLawBroken deflections wrong at high ellipticity",
-          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/821#issuecomment-7353322250"
-        },
-        "PyAutoLabs/PyAutoGalaxy#822:opened": {
-          "id": "PyAutoLabs/PyAutoGalaxy#822:opened",
-          "task": "PyAutoLabs/PyAutoGalaxy#822",
-          "repo": "PyAutoLabs/PyAutoGalaxy",
-          "time": "2026-12-02T17:27:11Z",
-          "kind": "opened",
-          "summary": "PR opened",
-          "title": "fix: PowerLawBroken deflections wrong at high ellipticity",
-          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/822"
-        },
-        "PyAutoLabs/PyAutoGalaxy#821:opened": {
-          "id": "PyAutoLabs/PyAutoGalaxy#821:opened",
-          "task": "PyAutoLabs/PyAutoGalaxy#821",
-          "repo": "PyAutoLabs/PyAutoGalaxy",
-          "time": "2026-12-02T15:46:27Z",
-          "kind": "opened",
-          "summary": "Task opened",
-          "title": "fix: PowerLawBroken deflections wrong at high ellipticity",
-          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/821"
-        },
-        "PyAutoLabs/PyAutoGalaxy#819:comment-7349610911": {
-          "id": "PyAutoLabs/PyAutoGalaxy#819:comment-7349610911",
-          "task": "PyAutoLabs/PyAutoGalaxy#819",
-          "repo": "PyAutoLabs/PyAutoGalaxy",
-          "time": "2026-12-02T15:02:45Z",
-          "kind": "reported",
-          "summary": "Shipment reported — see source",
-          "title": "fix: elliptical dPIE and NFW deflections at off-centre singular points",
-          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/819#issuecomment-7349610911"
-        },
-        "PyAutoLabs/PyAutoGalaxy#819:closed": {
-          "id": "PyAutoLabs/PyAutoGalaxy#819:closed",
-          "task": "PyAutoLabs/PyAutoGalaxy#819",
-          "repo": "PyAutoLabs/PyAutoGalaxy",
-          "time": "2026-12-02T15:02:27Z",
-          "kind": "closed",
-          "summary": "Task closed",
-          "title": "fix: elliptical dPIE and NFW deflections at off-centre singular points",
-          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/819"
-        },
-        "PyAutoLabs/PyAutoGalaxy#820:merged": {
-          "id": "PyAutoLabs/PyAutoGalaxy#820:merged",
-          "task": "PyAutoLabs/PyAutoGalaxy#820",
-          "repo": "PyAutoLabs/PyAutoGalaxy",
-          "time": "2026-12-02T15:02:25Z",
-          "kind": "merged",
-          "summary": "PR merged",
-          "title": "fix: elliptical dPIE and NFW deflections at off-centre singular points",
-          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/820"
-        },
-        "PyAutoLabs/PyAutoGalaxy#819:comment-7348344848": {
-          "id": "PyAutoLabs/PyAutoGalaxy#819:comment-7348344848",
-          "task": "PyAutoLabs/PyAutoGalaxy#819",
-          "repo": "PyAutoLabs/PyAutoGalaxy",
-          "time": "2026-12-02T14:19:08Z",
-          "kind": "progress",
-          "summary": "Library PR recorded",
-          "title": "fix: elliptical dPIE and NFW deflections at off-centre singular points",
-          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/issues/819#issuecomment-7348344848"
-        },
-        "PyAutoLabs/PyAutoGalaxy#820:opened": {
-          "id": "PyAutoLabs/PyAutoGalaxy#820:opened",
-          "task": "PyAutoLabs/PyAutoGalaxy#820",
-          "repo": "PyAutoLabs/PyAutoGalaxy",
-          "time": "2026-12-02T13:45:41Z",
-          "kind": "opened",
-          "summary": "PR opened",
-          "title": "fix: elliptical dPIE and NFW deflections at off-centre singular points",
-          "url": "https://github.com/PyAutoLabs/PyAutoGalaxy/pull/820"
         }
       },
       "tasks": {
@@ -6979,13 +6986,6 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-03T01:20:28Z"
-        },
-        "820": {
-          "title": "fix: elliptical dPIE and NFW deflections at off-centre singular points",
-          "is_pr": true,
-          "issue": null,
-          "state": "closed",
-          "revision": "2026-12-03T01:20:29Z"
         },
         "833": {
           "title": "fix: NFW kernel second-order cost (phase 2 of #830)",
@@ -7761,14 +7761,28 @@
           "title": "Tests: compile JAX derivatives once, not one operation at a time",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2027-01-01T11:32:33Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:32:34Z"
+        },
+        "941": {
+          "title": "fix: extract_attribute no longer depends on which profile is first",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:15:38Z"
+        },
+        "942": {
+          "title": "Give every cored light profile one default radius_break, 0.025",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:28:28Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoGut": {
       "events": {
@@ -7802,10 +7816,10 @@
           "revision": "2026-12-10T21:05:04Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoHands": {
       "events": {
@@ -8361,13 +8375,23 @@
           "revision": "2026-12-28T23:19:59Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoHeart": {
       "events": {
+        "PyAutoLabs/PyAutoHeart#429:merged": {
+          "id": "PyAutoLabs/PyAutoHeart#429:merged",
+          "task": "PyAutoLabs/PyAutoHeart#429",
+          "repo": "PyAutoLabs/PyAutoHeart",
+          "time": "2027-01-01T14:32:56Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix(checks): a read that fails is unread, never healthy",
+          "url": "https://github.com/PyAutoLabs/PyAutoHeart/pull/429"
+        },
         "PyAutoLabs/PyAutoHeart#429:opened": {
           "id": "PyAutoLabs/PyAutoHeart#429:opened",
           "task": "PyAutoLabs/PyAutoHeart#429",
@@ -9366,7 +9390,7 @@
           "is_pr": false,
           "issue": null,
           "state": "open",
-          "revision": "2027-01-01T03:07:30Z"
+          "revision": "2027-01-01T18:54:36Z"
         },
         "428": {
           "title": "10 s limit for the large JAX compile tests",
@@ -9379,14 +9403,14 @@
           "title": "fix(checks): a read that fails is unread, never healthy",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2027-01-01T11:32:34Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:32:59Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoInsight": {
       "events": {
@@ -9926,13 +9950,63 @@
           "revision": "2026-12-29T12:37:21Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoLens": {
       "events": {
+        "PyAutoLabs/PyAutoLens#1006:merged": {
+          "id": "PyAutoLabs/PyAutoLens#1006:merged",
+          "task": "PyAutoLabs/PyAutoLens#1006",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2027-01-01T18:43:28Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Fix the PairAll permutation overflow and the recovery's dropped plane_redshift",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/1006"
+        },
+        "PyAutoLabs/PyAutoLens#1006:opened": {
+          "id": "PyAutoLabs/PyAutoLens#1006:opened",
+          "task": "PyAutoLabs/PyAutoLens#1006",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2027-01-01T18:28:44Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "Fix the PairAll permutation overflow and the recovery's dropped plane_redshift",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/1006"
+        },
+        "PyAutoLabs/PyAutoLens#1005:merged": {
+          "id": "PyAutoLabs/PyAutoLens#1005:merged",
+          "task": "PyAutoLabs/PyAutoLens#1005",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2027-01-01T18:15:40Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: Tracer.extract_attribute is right in any order and honours filter_nones",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/1005"
+        },
+        "PyAutoLabs/PyAutoLens#1005:opened": {
+          "id": "PyAutoLabs/PyAutoLens#1005:opened",
+          "task": "PyAutoLabs/PyAutoLens#1005",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2027-01-01T18:04:59Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: Tracer.extract_attribute is right in any order and honours filter_nones",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/1005"
+        },
+        "PyAutoLabs/PyAutoLens#1004:merged": {
+          "id": "PyAutoLabs/PyAutoLens#1004:merged",
+          "task": "PyAutoLabs/PyAutoLens#1004",
+          "repo": "PyAutoLabs/PyAutoLens",
+          "time": "2027-01-01T14:32:35Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Compile fewer copies of the point solve in the JAX point tests, and remove a retired plot key",
+          "url": "https://github.com/PyAutoLabs/PyAutoLens/pull/1004"
+        },
         "PyAutoLabs/PyAutoLens#1004:opened": {
           "id": "PyAutoLabs/PyAutoLens#1004:opened",
           "task": "PyAutoLabs/PyAutoLens#1004",
@@ -13250,14 +13324,28 @@
           "title": "Compile fewer copies of the point solve in the JAX point tests, and remove a retired plot key",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T17:42:21Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:32:37Z"
+        },
+        "1005": {
+          "title": "fix: Tracer.extract_attribute is right in any order and honours filter_nones",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:15:43Z"
+        },
+        "1006": {
+          "title": "Fix the PairAll permutation overflow and the recovery's dropped plane_redshift",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:43:30Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoMemory": {
       "events": {
@@ -13534,10 +13622,10 @@
           "revision": "2026-12-31T12:25:25Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoMind": {
       "events": {
@@ -15538,13 +15626,33 @@
           "revision": "2026-12-30T13:02:14Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoNerves": {
       "events": {
+        "PyAutoLabs/PyAutoNerves#235:merged": {
+          "id": "PyAutoLabs/PyAutoNerves#235:merged",
+          "task": "PyAutoLabs/PyAutoNerves#235",
+          "repo": "PyAutoLabs/PyAutoNerves",
+          "time": "2027-01-01T18:15:32Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix(conf): threads can read a config at the same time",
+          "url": "https://github.com/PyAutoLabs/PyAutoNerves/pull/235"
+        },
+        "PyAutoLabs/PyAutoNerves#235:opened": {
+          "id": "PyAutoLabs/PyAutoNerves#235:opened",
+          "task": "PyAutoLabs/PyAutoNerves#235",
+          "repo": "PyAutoLabs/PyAutoNerves",
+          "time": "2027-01-01T18:04:54Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix(conf): threads can read a config at the same time",
+          "url": "https://github.com/PyAutoLabs/PyAutoNerves/pull/235"
+        },
         "PyAutoLabs/PyAutoNerves#234:merged": {
           "id": "PyAutoLabs/PyAutoNerves#234:merged",
           "task": "PyAutoLabs/PyAutoNerves#234",
@@ -15826,12 +15934,19 @@
           "issue": null,
           "state": "closed",
           "revision": "2026-12-31T16:34:28Z"
+        },
+        "235": {
+          "title": "fix(conf): threads can read a config at the same time",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:15:34Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoPulse": {
       "events": {
@@ -16484,16 +16599,6 @@
           "summary": "PR merged",
           "title": "catalogue: accept multi_galaxy_hard dataset type",
           "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/99"
-        },
-        "PyAutoLabs/PyAutoPulse#99:opened": {
-          "id": "PyAutoLabs/PyAutoPulse#99:opened",
-          "task": "PyAutoLabs/PyAutoPulse#99",
-          "repo": "PyAutoLabs/PyAutoPulse",
-          "time": "2026-12-02T12:13:04Z",
-          "kind": "opened",
-          "summary": "PR opened",
-          "title": "catalogue: accept multi_galaxy_hard dataset type",
-          "url": "https://github.com/PyAutoLabs/PyAutoPulse/pull/99"
         }
       },
       "tasks": {
@@ -16694,13 +16799,23 @@
           "revision": "2026-12-27T10:31:07Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoReduce": {
       "events": {
+        "PyAutoLabs/PyAutoReduce#167:merged": {
+          "id": "PyAutoLabs/PyAutoReduce#167:merged",
+          "task": "PyAutoLabs/PyAutoReduce#167",
+          "repo": "PyAutoLabs/PyAutoReduce",
+          "time": "2027-01-01T14:32:41Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Do not warn when a blank-sky field has no sources",
+          "url": "https://github.com/PyAutoLabs/PyAutoReduce/pull/167"
+        },
         "PyAutoLabs/PyAutoReduce#167:opened": {
           "id": "PyAutoLabs/PyAutoReduce#167:opened",
           "task": "PyAutoLabs/PyAutoReduce#167",
@@ -19511,14 +19626,14 @@
           "title": "Do not warn when a blank-sky field has no sources",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T16:50:38Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:32:43Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoScientist": {
       "events": {
@@ -19643,10 +19758,10 @@
           "revision": "2026-12-22T10:23:15Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autocti_assistant": {
       "events": {
@@ -19707,10 +19822,10 @@
           "revision": "2026-12-25T09:05:20Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autocti_visualization": {
       "events": {
@@ -19744,13 +19859,23 @@
           "revision": "2026-12-26T23:08:18Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autocti_workspace": {
       "events": {
+        "PyAutoLabs/autocti_workspace#54:merged": {
+          "id": "PyAutoLabs/autocti_workspace#54:merged",
+          "task": "PyAutoLabs/autocti_workspace#54",
+          "repo": "PyAutoLabs/autocti_workspace",
+          "time": "2027-01-01T14:33:07Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Fix lost points and missing quadrants in two CTI diagnostic figures",
+          "url": "https://github.com/PyAutoLabs/autocti_workspace/pull/54"
+        },
         "PyAutoLabs/autocti_workspace#54:opened": {
           "id": "PyAutoLabs/autocti_workspace#54:opened",
           "task": "PyAutoLabs/autocti_workspace#54",
@@ -19831,22 +19956,22 @@
           "title": "Fix lost points and missing quadrants in two CTI diagnostic figures",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T17:12:20Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:09Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autocti_workspace_test": {
       "events": {},
       "tasks": {},
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autofit_assistant": {
       "events": {
@@ -19880,10 +20005,10 @@
           "revision": "2026-12-25T09:05:23Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autofit_inference": {
       "events": {
@@ -20143,10 +20268,10 @@
           "revision": "2026-12-30T12:22:52Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autofit_profiling": {
       "events": {
@@ -20217,21 +20342,31 @@
           "revision": "2026-12-21T19:29:56Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autofit_visualization": {
       "events": {},
       "tasks": {},
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autofit_workspace": {
       "events": {
+        "PyAutoLabs/autofit_workspace#190:merged": {
+          "id": "PyAutoLabs/autofit_workspace#190:merged",
+          "task": "PyAutoLabs/autofit_workspace#190",
+          "repo": "PyAutoLabs/autofit_workspace",
+          "time": "2027-01-01T14:32:59Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Mirror the library's EP overlay and MLE plot switches in the config",
+          "url": "https://github.com/PyAutoLabs/autofit_workspace/pull/190"
+        },
         "PyAutoLabs/autofit_workspace#190:opened": {
           "id": "PyAutoLabs/autofit_workspace#190:opened",
           "task": "PyAutoLabs/autofit_workspace#190",
@@ -20349,22 +20484,22 @@
           "title": "Mirror the library's EP overlay and MLE plot switches in the config",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T16:50:36Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:02Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autofit_workspace_developer": {
       "events": {},
       "tasks": {},
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autofit_workspace_test": {
       "events": {
@@ -20934,10 +21069,10 @@
           "revision": "2026-12-29T15:15:45Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autogalaxy_assistant": {
       "events": {
@@ -21042,10 +21177,10 @@
           "revision": "2026-12-29T11:13:12Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autogalaxy_visualization": {
       "events": {
@@ -21079,13 +21214,23 @@
           "revision": "2026-12-14T20:49:13Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autogalaxy_workspace": {
       "events": {
+        "PyAutoLabs/autogalaxy_workspace#302:merged": {
+          "id": "PyAutoLabs/autogalaxy_workspace#302:merged",
+          "task": "PyAutoLabs/autogalaxy_workspace#302",
+          "repo": "PyAutoLabs/autogalaxy_workspace",
+          "time": "2027-01-01T14:33:01Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle",
+          "url": "https://github.com/PyAutoLabs/autogalaxy_workspace/pull/302"
+        },
         "PyAutoLabs/autogalaxy_workspace#302:opened": {
           "id": "PyAutoLabs/autogalaxy_workspace#302:opened",
           "task": "PyAutoLabs/autogalaxy_workspace#302",
@@ -21473,17 +21618,27 @@
           "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T16:43:37Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:04Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autogalaxy_workspace_test": {
       "events": {
+        "PyAutoLabs/autogalaxy_workspace_test#148:merged": {
+          "id": "PyAutoLabs/autogalaxy_workspace_test#148:merged",
+          "task": "PyAutoLabs/autogalaxy_workspace_test#148",
+          "repo": "PyAutoLabs/autogalaxy_workspace_test",
+          "time": "2027-01-01T14:33:10Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle; smoke gate is within budget",
+          "url": "https://github.com/PyAutoLabs/autogalaxy_workspace_test/pull/148"
+        },
         "PyAutoLabs/autogalaxy_workspace_test#148:opened": {
           "id": "PyAutoLabs/autogalaxy_workspace_test#148:opened",
           "task": "PyAutoLabs/autogalaxy_workspace_test#148",
@@ -21645,14 +21800,14 @@
           "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle; smoke gate is within budget",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T18:47:00Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:12Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autolens_assistant": {
       "events": {
@@ -22131,10 +22286,10 @@
           "revision": "2026-12-29T11:13:55Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autolens_inference": {
       "events": {
@@ -22690,20 +22845,90 @@
           "revision": "2026-12-23T10:03:11Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autolens_profiling": {
       "events": {
+        "PyAutoLabs/autolens_profiling#608:merged": {
+          "id": "PyAutoLabs/autolens_profiling#608:merged",
+          "task": "PyAutoLabs/autolens_profiling#608",
+          "repo": "PyAutoLabs/autolens_profiling",
+          "time": "2027-01-01T19:01:13Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Point-source cell: magnification threshold back to 0.1",
+          "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/608"
+        },
+        "PyAutoLabs/autolens_profiling#608:opened": {
+          "id": "PyAutoLabs/autolens_profiling#608:opened",
+          "task": "PyAutoLabs/autolens_profiling#608",
+          "repo": "PyAutoLabs/autolens_profiling",
+          "time": "2027-01-01T18:51:25Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "Point-source cell: magnification threshold back to 0.1",
+          "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/608"
+        },
+        "PyAutoLabs/autolens_profiling#607:merged": {
+          "id": "PyAutoLabs/autolens_profiling#607:merged",
+          "task": "PyAutoLabs/autolens_profiling#607",
+          "repo": "PyAutoLabs/autolens_profiling",
+          "time": "2027-01-01T18:36:15Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Joint likelihoods: the cause of the exceptions and of the jumps",
+          "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/607"
+        },
+        "PyAutoLabs/autolens_profiling#607:opened": {
+          "id": "PyAutoLabs/autolens_profiling#607:opened",
+          "task": "PyAutoLabs/autolens_profiling#607",
+          "repo": "PyAutoLabs/autolens_profiling",
+          "time": "2027-01-01T18:27:41Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "Joint likelihoods: the cause of the exceptions and of the jumps",
+          "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/607"
+        },
+        "PyAutoLabs/autolens_profiling#605:merged": {
+          "id": "PyAutoLabs/autolens_profiling#605:merged",
+          "task": "PyAutoLabs/autolens_profiling#605",
+          "repo": "PyAutoLabs/autolens_profiling",
+          "time": "2027-01-01T16:04:25Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Joint multi-dataset likelihoods: 4x faster colour solve, and their first standard checks",
+          "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/605"
+        },
+        "PyAutoLabs/autolens_profiling#606:merged": {
+          "id": "PyAutoLabs/autolens_profiling#606:merged",
+          "task": "PyAutoLabs/autolens_profiling#606",
+          "repo": "PyAutoLabs/autolens_profiling",
+          "time": "2027-01-01T15:43:45Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Scripts and results: how smooth is the likelihood on a Delaunay mesh?",
+          "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/606"
+        },
+        "PyAutoLabs/autolens_profiling#606:opened": {
+          "id": "PyAutoLabs/autolens_profiling#606:opened",
+          "task": "PyAutoLabs/autolens_profiling#606",
+          "repo": "PyAutoLabs/autolens_profiling",
+          "time": "2027-01-01T14:43:49Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "Scripts and results: how smooth is the likelihood on a Delaunay mesh?",
+          "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/606"
+        },
         "PyAutoLabs/autolens_profiling#605:opened": {
           "id": "PyAutoLabs/autolens_profiling#605:opened",
           "task": "PyAutoLabs/autolens_profiling#605",
           "repo": "PyAutoLabs/autolens_profiling",
           "time": "2026-12-31T20:19:04Z",
           "kind": "opened",
-          "summary": "Draft PR opened",
+          "summary": "PR opened",
           "title": "Joint multi-dataset likelihoods: 4x faster colour solve, and their first standard checks",
           "url": "https://github.com/PyAutoLabs/autolens_profiling/pull/605"
         },
@@ -24436,36 +24661,6 @@
           "summary": "Discussion update recorded",
           "title": "feat: multi_galaxy_hard N=40 cell, flowing to Pulse and Insight",
           "url": "https://github.com/PyAutoLabs/autolens_profiling/issues/540#issuecomment-7356911983"
-        },
-        "PyAutoLabs/autolens_profiling#540:comment-7348338677": {
-          "id": "PyAutoLabs/autolens_profiling#540:comment-7348338677",
-          "task": "PyAutoLabs/autolens_profiling#540",
-          "repo": "PyAutoLabs/autolens_profiling",
-          "time": "2026-12-02T14:18:54Z",
-          "kind": "progress",
-          "summary": "Discussion update recorded",
-          "title": "feat: multi_galaxy_hard N=40 cell, flowing to Pulse and Insight",
-          "url": "https://github.com/PyAutoLabs/autolens_profiling/issues/540#issuecomment-7348338677"
-        },
-        "PyAutoLabs/autolens_profiling#540:comment-7345015769": {
-          "id": "PyAutoLabs/autolens_profiling#540:comment-7345015769",
-          "task": "PyAutoLabs/autolens_profiling#540",
-          "repo": "PyAutoLabs/autolens_profiling",
-          "time": "2026-12-02T12:13:18Z",
-          "kind": "progress",
-          "summary": "Discussion update recorded",
-          "title": "feat: multi_galaxy_hard N=40 cell, flowing to Pulse and Insight",
-          "url": "https://github.com/PyAutoLabs/autolens_profiling/issues/540#issuecomment-7345015769"
-        },
-        "PyAutoLabs/autolens_profiling#540:opened": {
-          "id": "PyAutoLabs/autolens_profiling#540:opened",
-          "task": "PyAutoLabs/autolens_profiling#540",
-          "repo": "PyAutoLabs/autolens_profiling",
-          "time": "2026-12-02T12:10:54Z",
-          "kind": "opened",
-          "summary": "Task opened",
-          "title": "feat: multi_galaxy_hard N=40 cell, flowing to Pulse and Insight",
-          "url": "https://github.com/PyAutoLabs/autolens_profiling/issues/540"
         }
       },
       "tasks": {
@@ -24928,14 +25123,35 @@
           "title": "Joint multi-dataset likelihoods: 4x faster colour solve, and their first standard checks",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T20:44:29Z"
+          "state": "closed",
+          "revision": "2027-01-01T16:04:28Z"
+        },
+        "606": {
+          "title": "Scripts and results: how smooth is the likelihood on a Delaunay mesh?",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T15:43:48Z"
+        },
+        "607": {
+          "title": "Joint likelihoods: the cause of the exceptions and of the jumps",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:36:18Z"
+        },
+        "608": {
+          "title": "Point-source cell: magnification threshold back to 0.1",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T19:01:14Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autolens_visualization": {
       "events": {
@@ -25171,13 +25387,43 @@
           "revision": "2026-12-25T16:18:21Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autolens_workspace": {
       "events": {
+        "PyAutoLabs/autolens_workspace#781:merged": {
+          "id": "PyAutoLabs/autolens_workspace#781:merged",
+          "task": "PyAutoLabs/autolens_workspace#781",
+          "repo": "PyAutoLabs/autolens_workspace",
+          "time": "2027-01-01T18:57:41Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Point source fits: magnification threshold back to 0.1",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/781"
+        },
+        "PyAutoLabs/autolens_workspace#781:opened": {
+          "id": "PyAutoLabs/autolens_workspace#781:opened",
+          "task": "PyAutoLabs/autolens_workspace#781",
+          "repo": "PyAutoLabs/autolens_workspace",
+          "time": "2027-01-01T18:51:23Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "Point source fits: magnification threshold back to 0.1",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/781"
+        },
+        "PyAutoLabs/autolens_workspace#780:merged": {
+          "id": "PyAutoLabs/autolens_workspace#780:merged",
+          "task": "PyAutoLabs/autolens_workspace#780",
+          "repo": "PyAutoLabs/autolens_workspace",
+          "time": "2027-01-01T14:33:04Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace/pull/780"
+        },
         "PyAutoLabs/autolens_workspace#780:opened": {
           "id": "PyAutoLabs/autolens_workspace#780:opened",
           "task": "PyAutoLabs/autolens_workspace#780",
@@ -26856,17 +27102,34 @@
           "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T16:43:39Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:06Z"
+        },
+        "781": {
+          "title": "Point source fits: magnification threshold back to 0.1",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:57:44Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autolens_workspace_developer": {
       "events": {
+        "PyAutoLabs/autolens_workspace_developer#157:merged": {
+          "id": "PyAutoLabs/autolens_workspace_developer#157:merged",
+          "task": "PyAutoLabs/autolens_workspace_developer#157",
+          "repo": "PyAutoLabs/autolens_workspace_developer",
+          "time": "2027-01-01T14:33:21Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Repair scripts which use removed library API",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_developer/pull/157"
+        },
         "PyAutoLabs/autolens_workspace_developer#157:opened": {
           "id": "PyAutoLabs/autolens_workspace_developer#157:opened",
           "task": "PyAutoLabs/autolens_workspace_developer#157",
@@ -27156,17 +27419,27 @@
           "title": "Repair scripts which use removed library API",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2027-01-01T11:32:35Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:23Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autolens_workspace_test": {
       "events": {
+        "PyAutoLabs/autolens_workspace_test#413:merged": {
+          "id": "PyAutoLabs/autolens_workspace_test#413:merged",
+          "task": "PyAutoLabs/autolens_workspace_test#413",
+          "repo": "PyAutoLabs/autolens_workspace_test",
+          "time": "2027-01-01T14:33:12Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Compile less in two slow smoke scripts; drop duplicate light profile priors and the retired data_no_ellipse to",
+          "url": "https://github.com/PyAutoLabs/autolens_workspace_test/pull/413"
+        },
         "PyAutoLabs/autolens_workspace_test#413:opened": {
           "id": "PyAutoLabs/autolens_workspace_test#413:opened",
           "task": "PyAutoLabs/autolens_workspace_test#413",
@@ -28164,14 +28437,14 @@
           "title": "Compile less in two slow smoke scripts; drop duplicate light profile priors and the retired data_no_ellipse to",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T18:47:03Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:15Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autoreduce_assistant": {
       "events": {
@@ -28286,10 +28559,10 @@
           "revision": "2026-12-22T10:23:31Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/autoreduce_workspace": {
       "events": {
@@ -29176,10 +29449,10 @@
           "revision": "2026-12-22T10:06:43Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/euclid_strong_lens_modeling_pipeline": {
       "events": {
@@ -29500,10 +29773,10 @@
           "revision": "2026-12-21T19:16:11Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/pyauto_results_site": {
       "status": "unavailable",
@@ -29543,10 +29816,10 @@
           "revision": "2026-12-21T21:15:01Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "Jammy2211/euclid_assistant": {
       "status": "unavailable",
@@ -29563,13 +29836,23 @@
     "PyAutoLabs/HowToFit": {
       "events": {},
       "tasks": {},
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/HowToGalaxy": {
       "events": {
+        "PyAutoLabs/HowToGalaxy#113:merged": {
+          "id": "PyAutoLabs/HowToGalaxy#113:merged",
+          "task": "PyAutoLabs/HowToGalaxy#113",
+          "repo": "PyAutoLabs/HowToGalaxy",
+          "time": "2027-01-01T14:33:15Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle",
+          "url": "https://github.com/PyAutoLabs/HowToGalaxy/pull/113"
+        },
         "PyAutoLabs/HowToGalaxy#113:opened": {
           "id": "PyAutoLabs/HowToGalaxy#113:opened",
           "task": "PyAutoLabs/HowToGalaxy#113",
@@ -29640,17 +29923,27 @@
           "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T18:46:53Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:17Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/HowToLens": {
       "events": {
+        "PyAutoLabs/HowToLens#147:merged": {
+          "id": "PyAutoLabs/HowToLens#147:merged",
+          "task": "PyAutoLabs/HowToLens#147",
+          "repo": "PyAutoLabs/HowToLens",
+          "time": "2027-01-01T14:33:18Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle",
+          "url": "https://github.com/PyAutoLabs/HowToLens/pull/147"
+        },
         "PyAutoLabs/HowToLens#147:opened": {
           "id": "PyAutoLabs/HowToLens#147:opened",
           "task": "PyAutoLabs/HowToLens#147",
@@ -29775,24 +30068,94 @@
           "title": "Drop duplicate light profile priors and the retired data_no_ellipse toggle",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T18:46:54Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:21Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoArray": {
       "events": {
+        "PyAutoLabs/PyAutoArray#814:merged": {
+          "id": "PyAutoLabs/PyAutoArray#814:merged",
+          "task": "PyAutoLabs/PyAutoArray#814",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2027-01-01T18:11:34Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "fix: coupled joint inversions are accurate when a later band is regularized most strongly",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/814"
+        },
+        "PyAutoLabs/PyAutoArray#814:opened": {
+          "id": "PyAutoLabs/PyAutoArray#814:opened",
+          "task": "PyAutoLabs/PyAutoArray#814",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2027-01-01T18:02:56Z",
+          "kind": "opened",
+          "summary": "PR opened",
+          "title": "fix: coupled joint inversions are accurate when a later band is regularized most strongly",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/814"
+        },
+        "PyAutoLabs/PyAutoArray#813:merged": {
+          "id": "PyAutoLabs/PyAutoArray#813:merged",
+          "task": "PyAutoLabs/PyAutoArray#813",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2027-01-01T15:50:51Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "perf: positive-only solve from one factorization, 4x faster colour-regularized joint likelihood",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/813"
+        },
+        "PyAutoLabs/PyAutoArray#806:comment-8284672409": {
+          "id": "PyAutoLabs/PyAutoArray#806:comment-8284672409",
+          "task": "PyAutoLabs/PyAutoArray#806",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2027-01-01T15:44:58Z",
+          "kind": "progress",
+          "summary": "Discussion update recorded",
+          "title": "research: make the likelihood of a Delaunay mesh smooth",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/806#issuecomment-8284672409"
+        },
+        "PyAutoLabs/PyAutoArray#806:closed": {
+          "id": "PyAutoLabs/PyAutoArray#806:closed",
+          "task": "PyAutoLabs/PyAutoArray#806",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2027-01-01T14:33:35Z",
+          "kind": "closed",
+          "summary": "Task closed",
+          "title": "research: make the likelihood of a Delaunay mesh smooth",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/issues/806"
+        },
+        "PyAutoLabs/PyAutoArray#811:merged": {
+          "id": "PyAutoLabs/PyAutoArray#811:merged",
+          "task": "PyAutoLabs/PyAutoArray#811",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2027-01-01T14:33:34Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "feat: DelaunayNN option which takes the regularization signals from the image plane",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/811"
+        },
+        "PyAutoLabs/PyAutoArray#812:merged": {
+          "id": "PyAutoLabs/PyAutoArray#812:merged",
+          "task": "PyAutoLabs/PyAutoArray#812",
+          "repo": "PyAutoLabs/PyAutoArray",
+          "time": "2027-01-01T14:32:29Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Maintenance: no 0 / 0 in masked residuals, two faster tests, checked log warnings",
+          "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/812"
+        },
         "PyAutoLabs/PyAutoArray#813:opened": {
           "id": "PyAutoLabs/PyAutoArray#813:opened",
           "task": "PyAutoLabs/PyAutoArray#813",
           "repo": "PyAutoLabs/PyAutoArray",
           "time": "2026-12-31T18:46:38Z",
           "kind": "opened",
-          "summary": "Draft PR opened",
+          "summary": "PR opened",
           "title": "perf: positive-only solve from one factorization, 4x faster colour-regularized joint likelihood",
           "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/813"
         },
@@ -29812,7 +30175,7 @@
           "repo": "PyAutoLabs/PyAutoArray",
           "time": "2026-12-31T14:28:39Z",
           "kind": "opened",
-          "summary": "Draft PR opened",
+          "summary": "PR opened",
           "title": "feat: DelaunayNN option which takes the regularization signals from the image plane",
           "url": "https://github.com/PyAutoLabs/PyAutoArray/pull/811"
         },
@@ -32876,8 +33239,8 @@
           "title": "research: make the likelihood of a Delaunay mesh smooth",
           "is_pr": false,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-28T17:40:07Z"
+          "state": "closed",
+          "revision": "2027-01-01T15:44:58Z"
         },
         "807": {
           "title": "Show the neighbours of a lone bright source pixel, drop a needless warning, and faster JAX tests",
@@ -32911,28 +33274,35 @@
           "title": "feat: DelaunayNN option which takes the regularization signals from the image plane",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T14:28:45Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:33:37Z"
         },
         "812": {
           "title": "Maintenance: no 0 / 0 in masked residuals, two faster tests, checked log warnings",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T18:27:08Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:32:31Z"
         },
         "813": {
           "title": "perf: positive-only solve from one factorization, 4x faster colour-regularized joint likelihood",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T20:44:29Z"
+          "state": "closed",
+          "revision": "2027-01-01T16:36:51Z"
+        },
+        "814": {
+          "title": "fix: coupled joint inversions are accurate when a later band is regularized most strongly",
+          "is_pr": true,
+          "issue": null,
+          "state": "closed",
+          "revision": "2027-01-01T18:18:05Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoBrain": {
       "events": {
@@ -39240,10 +39610,10 @@
           "revision": "2026-12-31T16:34:52Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoBroca": {
       "events": {
@@ -39277,13 +39647,23 @@
           "revision": "2026-12-22T10:23:20Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoCTI": {
       "events": {
+        "PyAutoLabs/PyAutoCTI#140:merged": {
+          "id": "PyAutoLabs/PyAutoCTI#140:merged",
+          "task": "PyAutoLabs/PyAutoCTI#140",
+          "repo": "PyAutoLabs/PyAutoCTI",
+          "time": "2027-01-01T14:32:38Z",
+          "kind": "merged",
+          "summary": "PR merged",
+          "title": "Tests: own output folder per test, and checks for tests that checked too little",
+          "url": "https://github.com/PyAutoLabs/PyAutoCTI/pull/140"
+        },
         "PyAutoLabs/PyAutoCTI#140:opened": {
           "id": "PyAutoLabs/PyAutoCTI#140:opened",
           "task": "PyAutoLabs/PyAutoCTI#140",
@@ -39435,14 +39815,14 @@
           "title": "Tests: own output folder per test, and checks for tests that checked too little",
           "is_pr": true,
           "issue": null,
-          "state": "open",
-          "revision": "2026-12-31T19:12:54Z"
+          "state": "closed",
+          "revision": "2027-01-01T14:32:40Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     },
     "PyAutoLabs/PyAutoCortex": {
       "events": {
@@ -39766,10 +40146,10 @@
           "revision": "2026-12-21T21:49:17Z"
         }
       },
-      "checked": "2027-01-01T11:39:51Z",
+      "checked": "2027-01-01T19:03:58Z",
       "status": "ok",
       "reason": null,
-      "cursor": "2027-01-01T11:39:51Z"
+      "cursor": "2027-01-01T19:03:58Z"
     }
   },
   "next": 10,
