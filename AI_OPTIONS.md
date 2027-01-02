@@ -21,6 +21,10 @@ OpenCode are free ways to try an assistant. A browser chat with a GitHub connect
 discussion, but it cannot run code. Prices and quotas below are as of October 2026; check the linked
 provider pages, because they change often.
 
+**You can change your mind later.** An assistant is a folder of text files and Python scripts, and your project
+is saved the same way, so a different agent can open the same folder and carry on. Ask your agent to write what
+matters into the project, because a chat stays with the company that hosts it.
+
 In the commands below, replace `<assistant>` with the repository name from the table, for example
 `autolens_assistant`.
 

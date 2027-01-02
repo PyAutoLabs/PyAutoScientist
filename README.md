@@ -2,9 +2,9 @@
 
 [![organism](https://img.shields.io/endpoint?url=https://pyautolabs.github.io/PyAutoScientist/badge.json)](https://pyautolabs.github.io/PyAutoScientist/)
 
-**Building human knowledge with agentic AI**
+**Building human knowledge through natural language and agentic AI**
 
-A human-led research ecosystem where scientific software, knowledge and discovery continuously evolve through natural language.
+PyAutoScientist is an open scientific ecosystem dedicated to the generation, preservation and dissemination of human knowledge. It is designed to remain independent of any individual artificial intelligence, commercial provider or technological generation.
 
 You say in plain English what you want to build, understand or find out. AI agents do much of the work, and you decide what matters, what counts as evidence and what the results mean. Every piece of work answers one of three questions:
 
@@ -12,11 +12,11 @@ You say in plain English what you want to build, understand or find out. AI agen
 | --- | --- | --- |
 | **Software** | How do we do things? | Build a new lens model, test it and release it |
 | **Knowledge** | What do we know? | Write down what a paper claims, then check it |
-| **Science** | What can we discover? | Test an idea nobody has the answer to |
+| **Science** | How do we find out more? | Test an idea nobody has the answer to |
 
 Each one feeds the others: science shows what the software lacks, new software lets us check older results, and a confirmed finding becomes something we know.
 
-**[Read the idea in full](https://pyautoscientist.readthedocs.io/en/latest/philosophy.html)**, with an example and an honest list of what works today and what does not yet.
+**[Read the idea in full](https://pyautoscientist.readthedocs.io/en/latest/philosophy.html)**, with its five principles, an example and an honest list of what works today and what does not yet.
 
 This is an experimental reference implementation by James Nightingale, used to develop the [PyAuto astronomy software](https://pyautolabs.github.io). You do not need to adopt it, or use AI, to contribute to PyAutoLabs.
 

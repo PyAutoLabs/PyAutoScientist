@@ -27,6 +27,10 @@ PyAuto combines three priorities:
 - **Scientific trustworthiness:** validating AI-assisted work through testing,
   reproducible examples, attribution and transparent development records.
 
+These follow from the [five principles](https://pyautoscientist.readthedocs.io/en/latest/philosophy.html)
+behind PyAutoScientist: human knowledge, open science, independence from any one
+AI, reproducibility and accountability.
+
 This is a living policy and will evolve alongside the capabilities and risks
 of AI systems.
 
