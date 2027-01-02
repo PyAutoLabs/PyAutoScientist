@@ -67,7 +67,9 @@ help investigate a specific run, but are not a separate history ledger.
 ## Write the summary
 
 Lead with a few high-level outcomes, then active work/blockers and decisions
-or useful next steps. Link each significant outcome to its owning evidence,
+or useful next steps. An outcome is something we can now do, now know or have
+found out (Software, Knowledge, Science). Counts of tasks, commits or sessions
+are not outcomes, so leave them out unless asked. Link each significant outcome to its owning evidence,
 with an event date where available. Combine one task appearing in several
 organs into one account; do not count its issue, PR and release as three tasks.
 Keep domain judgments with their owner. Report scientific interpretations only

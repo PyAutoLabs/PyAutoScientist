@@ -2,7 +2,25 @@
 
 [![organism](https://img.shields.io/endpoint?url=https://pyautolabs.github.io/PyAutoScientist/badge.json)](https://pyautolabs.github.io/PyAutoScientist/)
 
-**PyAutoScientist enables human-led, natural-language software development** — an experimental reference implementation by James Nightingale. Humans describe what the software should do, why it is needed, and how success should be judged; specialist AI agents help plan, implement, test, and prepare releases. Humans remain responsible for scientific objectives, contributor communication, and consequential decisions. Using this ecosystem is optional: you do not need to adopt PyAutoScientist or use AI to contribute to PyAutoLabs.
+**Building human knowledge through natural language and agentic AI**
+
+PyAutoScientist is an open scientific ecosystem dedicated to the generation, preservation and dissemination of human knowledge. It is designed to remain independent of any individual artificial intelligence, commercial provider or technological generation.
+
+You say in plain English what you want to build, understand or find out. AI agents do much of the work, and you decide what matters, what counts as evidence and what the results mean. Every piece of work answers one of three questions:
+
+| | The question | For example |
+| --- | --- | --- |
+| **Software** | How do we do things? | Build a new lens model, test it and release it |
+| **Knowledge** | What do we know? | Write down what a paper claims, then check it |
+| **Science** | How do we find out more? | Test an idea nobody has the answer to |
+
+Each one feeds the others: science shows what the software lacks, new software lets us check older results, and a confirmed finding becomes something we know.
+
+**[Read the idea in full](https://pyautoscientist.readthedocs.io/en/latest/philosophy.html)**, with its five principles, an example and an honest list of what works today and what does not yet.
+
+This is an experimental reference implementation by James Nightingale, used to develop the [PyAuto astronomy software](https://pyautolabs.github.io). You do not need to adopt it, or use AI, to contribute to PyAutoLabs.
+
+## See it working
 
 See the **[PyAutoScientist Dashboard](https://pyautolabs.github.io/PyAutoScientist/)**
 to monitor work across the organism: expand an organ for a concise status and
@@ -78,9 +96,9 @@ PyAutoScientist is organised as a software organism whose repositories mirror th
 | Gut | [PyAutoGut](https://github.com/PyAutoLabs/PyAutoGut) | Holds stale branches, dead code and other condemned material as recoverable Git references before it is permanently removed. |
 <!-- repos_sync:organs:end -->
 
-PyAutoBrain also contains specialist agents that act like additional senses and capabilities. For example, its community agent serves as the organism’s **Ears**, listening to the shared Discussions hub and user-submitted GitHub issues, helping the human maintainer discuss them with contributors and routing actionable work into development.
+PyAutoBrain also contains specialist agents that act on what the organs hold. For example, **Ears** collects the public conversations on the shared Discussions hub and GitHub issues. The Brain's community agent then helps the human maintainer reply to contributors and turns actionable requests into development work.
 
-The Cortex keeps scientific experiments on a separate track from software development. An experiment is written down as a question with the result that will settle it stated in advance, waits for whatever software work it depends on to be finished, runs on a computing cluster, and then comes back for the human maintainer to judge. Its board shows every experiment currently on that track — waiting to start, running, or waiting on a verdict — and is published at <https://pyautolabs.github.io/PyAutoCortex/>. The verdicts themselves are recorded in the Cortex and nowhere else: a conclusion written only into a project’s own notes does not count, which is what keeps the record of what the science actually found complete.
+The Cortex keeps science on a separate track from software development. It holds one ledger for each science project: what matters now, the runs on the computing cluster, and a dated log that only grows. The log records what was set off, what was seen and what the human concluded, in their own words, so a project can be picked up where it was left. The Cortex records facts and never gives a verdict of its own. Its board is published at <https://pyautolabs.github.io/PyAutoCortex/>.
 
 The software developed by the organism lives across the [PyAutoLabs](https://github.com/PyAutoLabs) organisation. See the [PyAutoLabs front door](https://pyautolabs.github.io) for the full repository map.
 
