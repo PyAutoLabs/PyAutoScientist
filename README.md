@@ -2,7 +2,7 @@
 
 [![organism](https://img.shields.io/endpoint?url=https://pyautolabs.github.io/PyAutoScientist/badge.json)](https://pyautolabs.github.io/PyAutoScientist/)
 
-**PyAutoScientist enables human-led, natural-language software development** — an experimental reference implementation by James Nightingale. Humans describe what the software should do, why it is needed, and how success should be judged; specialist AI agents help plan, implement, test, and prepare releases. Humans remain responsible for scientific objectives, contributor communication, and consequential decisions. Using this ecosystem is optional: you do not need to adopt PyAutoScientist or use AI to contribute to PyAutoLabs.
+**PyAutoScientist is an ecosystem for human-led scientific software, knowledge and research, in plain language** — an experimental reference implementation by James Nightingale. Humans describe what is wanted, why it is needed, and how success should be judged. Specialist AI agents help plan, build, test and prepare releases of software, keep a record of what is known, and help run scientific projects. Humans remain responsible for scientific objectives, contributor communication, and consequential decisions. Using this ecosystem is optional: you do not need to adopt PyAutoScientist or use AI to contribute to PyAutoLabs.
 
 See the **[PyAutoScientist Dashboard](https://pyautolabs.github.io/PyAutoScientist/)**
 to monitor work across the organism: expand an organ for a concise status and
@@ -78,9 +78,9 @@ PyAutoScientist is organised as a software organism whose repositories mirror th
 | Gut | [PyAutoGut](https://github.com/PyAutoLabs/PyAutoGut) | Holds stale branches, dead code and other condemned material as recoverable Git references before it is permanently removed. |
 <!-- repos_sync:organs:end -->
 
-PyAutoBrain also contains specialist agents that act like additional senses and capabilities. For example, its community agent serves as the organism’s **Ears**, listening to the shared Discussions hub and user-submitted GitHub issues, helping the human maintainer discuss them with contributors and routing actionable work into development.
+PyAutoBrain also contains specialist agents that act on what the organs hold. For example, **Ears** collects the public conversations on the shared Discussions hub and GitHub issues. The Brain's community agent then helps the human maintainer reply to contributors and turns actionable requests into development work.
 
-The Cortex keeps scientific experiments on a separate track from software development. An experiment is written down as a question with the result that will settle it stated in advance, waits for whatever software work it depends on to be finished, runs on a computing cluster, and then comes back for the human maintainer to judge. Its board shows every experiment currently on that track — waiting to start, running, or waiting on a verdict — and is published at <https://pyautolabs.github.io/PyAutoCortex/>. The verdicts themselves are recorded in the Cortex and nowhere else: a conclusion written only into a project’s own notes does not count, which is what keeps the record of what the science actually found complete.
+The Cortex keeps science on a separate track from software development. It holds one ledger for each science project: what matters now, the runs on the computing cluster, and a dated log that only grows. The log records what was set off, what was seen and what the human concluded, in their own words, so a project can be picked up where it was left. The Cortex records facts and never gives a verdict of its own. Its board is published at <https://pyautolabs.github.io/PyAutoCortex/>.
 
 The software developed by the organism lives across the [PyAutoLabs](https://github.com/PyAutoLabs) organisation. See the [PyAutoLabs front door](https://pyautolabs.github.io) for the full repository map.
 
