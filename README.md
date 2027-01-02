@@ -2,7 +2,25 @@
 
 [![organism](https://img.shields.io/endpoint?url=https://pyautolabs.github.io/PyAutoScientist/badge.json)](https://pyautolabs.github.io/PyAutoScientist/)
 
-**PyAutoScientist is an ecosystem for human-led scientific software, knowledge and research, in plain language** — an experimental reference implementation by James Nightingale. Humans describe what is wanted, why it is needed, and how success should be judged. Specialist AI agents help plan, build, test and prepare releases of software, keep a record of what is known, and help run scientific projects. Humans remain responsible for scientific objectives, contributor communication, and consequential decisions. Using this ecosystem is optional: you do not need to adopt PyAutoScientist or use AI to contribute to PyAutoLabs.
+**Building human knowledge with agentic AI**
+
+A human-led research ecosystem where scientific software, knowledge and discovery continuously evolve through natural language.
+
+You say in plain English what you want to build, understand or find out. AI agents do much of the work, and you decide what matters, what counts as evidence and what the results mean. Every piece of work answers one of three questions:
+
+| | The question | For example |
+| --- | --- | --- |
+| **Software** | How do we do things? | Build a new lens model, test it and release it |
+| **Knowledge** | What do we know? | Write down what a paper claims, then check it |
+| **Science** | What can we discover? | Test an idea nobody has the answer to |
+
+Each one feeds the others: science shows what the software lacks, new software lets us check older results, and a confirmed finding becomes something we know.
+
+**[Read the idea in full](https://pyautoscientist.readthedocs.io/en/latest/philosophy.html)**, with an example and an honest list of what works today and what does not yet.
+
+This is an experimental reference implementation by James Nightingale, used to develop the [PyAuto astronomy software](https://pyautolabs.github.io). You do not need to adopt it, or use AI, to contribute to PyAutoLabs.
+
+## See it working
 
 See the **[PyAutoScientist Dashboard](https://pyautolabs.github.io/PyAutoScientist/)**
 to monitor work across the organism: expand an organ for a concise status and

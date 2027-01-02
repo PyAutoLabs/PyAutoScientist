@@ -6,7 +6,10 @@ discovering this repository. Read this file directly for the canonical instructi
 ## What this repo is
 
 **PyAutoScientist is the umbrella landing repo for the PyAuto organism** — a
-human-led AI software-development system. It presents the organism (what it is,
+human-led research ecosystem for software, knowledge and science. What it is for
+is written once, in
+[the philosophy page](https://github.com/PyAutoLabs/PyAutoBrain/blob/main/docs/philosophy.md);
+the README carries the short form. It presents the organism (what it is,
 how to fork it) through the docs and links in `README.md`; it is not a framework
 you install, and owns the Scientist overview renderer and reporting guidance. The organs that do the
 work are peer repositories — see the body map in `PyAutoMind/repos.yaml` and the
